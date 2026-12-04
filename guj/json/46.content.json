@@ -1,0 +1,4372 @@
+[
+  {
+    "content_id": "10046001001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:1",
+    "media_type": "Text",
+    "index_reference": "46001001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;ઈશ્વરની ઇચ્છાથી, મસીહ ઈસુના પ્રેષિત થવા માટે તેડાયેલ પાઉલ તથા ભાઈ સોસ્થેનેસ,</p>"
+  },
+  {
+    "content_id": "10046001002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:2",
+    "media_type": "Text",
+    "index_reference": "46001002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;કરિંથમાંની ઈશ્વરની મંડળી, મસીહ ઈસુમાં પવિત્ર થયેલા, અને પવિત્ર થવા માટે બોલાવેલા લોકોને, જેઓ હરકોઇ જગ્યાએ આપણા પ્રભુ ઈસુ મસીહને નામે પ્રાથઁના કરે છે, આપણા અને તેઓના પ્રભુ છે:</p>"
+  },
+  {
+    "content_id": "10046001003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:3",
+    "media_type": "Text",
+    "index_reference": "46001003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;આપણા પિતા ઈશ્વર અને પ્રભુ ઈસુ મસીહ તરફથી તમને કૃપા તથા શાંતિ પ્રાપ્ત થાઓ.</p>"
+  },
+  {
+    "content_id": "10046001004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:4",
+    "media_type": "Text",
+    "index_reference": "46001004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;મસીહ ઈસુમાં તમને મળેલી કૃપા તમારે માટે હું સદા મારા ઈશ્વરનો આભાર માનું છું:</p>"
+  },
+  {
+    "content_id": "10046001005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:5",
+    "media_type": "Text",
+    "index_reference": "46001005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;કારણ કે તેમનામાં તમે બધી રીતે સમૃધ્ધ થયા છો, દરેક પ્રકારની વાણી અને દરેક પ્રકારના જ્ઞાનથી,</p>"
+  },
+  {
+    "content_id": "10046001006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:6",
+    "media_type": "Text",
+    "index_reference": "46001006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;ઈશ્વરે તમારામાં મસીહ વિશેની અમારી સાક્ષી આપી છે.</p>"
+  },
+  {
+    "content_id": "10046001007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:7",
+    "media_type": "Text",
+    "index_reference": "46001007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;જેથી, આપણા પ્રભુ ઈસુ મસીહના પુનરાગમનની વાટ જોતાં, તમને કોઇ પણ આત્મિક દાનની કમી ન રહે.</p>"
+  },
+  {
+    "content_id": "10046001008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:8",
+    "media_type": "Text",
+    "index_reference": "46001008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;વળી તે તમને અંત સુધી સ્થિર રાખશે, જેથી તમે આપણા પ્રભુ ઈસુ મસીહના દિવસે નિદોઁષ રહો.</p>"
+  },
+  {
+    "content_id": "10046001009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:9",
+    "media_type": "Text",
+    "index_reference": "46001009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;ઈશ્વર વિશ્વાસુ છે, જેણે તમને પોતાના પુત્ર, આપણા પ્રભુ ઈસુ મસીહની સંગતમાં બોલાવ્યા છે.</p>"
+  },
+  {
+    "content_id": "10046001010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:10",
+    "media_type": "Text",
+    "index_reference": "46001010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;ભાઈઓ અને બહેનો, પ્રભુ ઈસુ મસીહને નામે હું તમને વિનંતી કરું છું કે, તમે બધા એકબીજા સાથે એકમતના થાઓ, અને તમારામાં કોઇ ભાગલા ન પડે, પણ મનમાં અને વિચારમાં પૂણઁ રીતે એક થાઓ.</p>"
+  },
+  {
+    "content_id": "10046001011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:11",
+    "media_type": "Text",
+    "index_reference": "46001011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;ભાઈઓ અને બહેનો, કલોએના ઘરના કેટલાકે મને કહ્યું છે કે તમારામાં ઝગડા છે.</p>"
+  },
+  {
+    "content_id": "10046001012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:12",
+    "media_type": "Text",
+    "index_reference": "46001012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;મારા કહેવાનો અથઁ આ છેઃ તમારાંમાંનો એક કહે છે કે: “હું પાઉલને અનુસરુ છું,” બીજો કહે છે કે, “હું અપોલસને અનુસરુ છું,” બીજા, “હું કેફાને અનુસરુ છું,” વળી બીજા કેટલાક કહે છે “હું મસીહને અનુસરુ છું.”</p>"
+  },
+  {
+    "content_id": "10046001013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:13",
+    "media_type": "Text",
+    "index_reference": "46001013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;શું મસીહ વિભાજીત થયા છે? શું પાઉલ તમારાંં માટે ક્રૂસે જડાયો? શું પાઉલને નામે તમે બાપ્તિસ્મા પામ્યા છો?</p>"
+  },
+  {
+    "content_id": "10046001014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:14",
+    "media_type": "Text",
+    "index_reference": "46001014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;હું ઈશ્વરનો આભાર માનું છું કે મેં ક્રીસ્પસ અને ગાયસ સિવાય બીજા કોઈને બાપ્તિસ્મા આપ્યું નથી.</p>"
+  },
+  {
+    "content_id": "10046001015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:15",
+    "media_type": "Text",
+    "index_reference": "46001015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;જેથી એવું કોઈ ન કહી શકે કે તમે મારા નામે બાપ્તિસ્મા પામ્યા હતા.</p>"
+  },
+  {
+    "content_id": "10046001016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:16",
+    "media_type": "Text",
+    "index_reference": "46001016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;(હા, મેં સ્તેફનાસના કુટુંબને પણ બાપ્તિસ્મા આપ્યું હતું. એ સિવાય બીજા કોઈને મેં બાપ્તિસ્મા આપ્યું હોય એવું મને યાદ નથી.)</p>"
+  },
+  {
+    "content_id": "10046001017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:17",
+    "media_type": "Text",
+    "index_reference": "46001017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;કારણ કે બાપ્તિસ્મા આપવાં માટે મસીહે મને મોકલ્યો નથી. પણ સુસમાચાર પ્રગટ કરવા જ્ઞાનને વાકછટાથી નહિ, રખેને મસીહના ક્રૂસનુ સામથ્યઁ વ્યથઁ જાય.</p>"
+  },
+  {
+    "content_id": "10046001018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:18",
+    "media_type": "Text",
+    "index_reference": "46001018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;કેમકે નાશ પામનારાઓને તો ક્રૂસની વાત મૂખઁતા જેવી લાગે છે, પણ આપણ તારણ પામેલાંઓ માટે તો તે ઈશ્વરનું સામર્થ્ય છે.</p>"
+  },
+  {
+    "content_id": "10046001019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:19",
+    "media_type": "Text",
+    "index_reference": "46001019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;કેમકે લખેલું છે: “હું જ્ઞાનીઓના જ્ઞાનનો નાશ કરીશ; અને બુધ્ધિમાનોની ની બુધ્ધિને નિરથઁક કરીશ.”</p>"
+  },
+  {
+    "content_id": "10046001020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:20",
+    "media_type": "Text",
+    "index_reference": "46001020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;તો જ્ઞાની કયાં છે? નિયમશાસ્ત્રના પંડિતો કયાં છે? આ જમાનાના તત્વજ્ઞાની કયાં છે? શું ઈશ્વરે જગતના જ્ઞાનને મુખઁ બનાવ્યું નથી?</p>"
+  },
+  {
+    "content_id": "10046001021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:21",
+    "media_type": "Text",
+    "index_reference": "46001021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;કેમકે ઈશ્વરના જ્ઞાન પ્રમાણે જગતે પોતાના જ્ઞાનથી તેમને ઓળખ્યા નહિ, તેથી જે ઉપદેશ આપવામાં આવ્યો હતો તેની મૂખઁતા દ્રારા વિશ્વાસ કરનારાઓનું તારણ કરવાનું ઇશ્વરને પસંદ પડયું.</p>"
+  },
+  {
+    "content_id": "10046001022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:22",
+    "media_type": "Text",
+    "index_reference": "46001022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;યહૂદીઓ ચિહ્નની માગણી કરે છે, અને ગ્રીકો જ્ઞાન શોધે છે.</p>"
+  },
+  {
+    "content_id": "10046001023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:23",
+    "media_type": "Text",
+    "index_reference": "46001023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;પણ અમે તો ક્રૂસે જડાયેલા મસીહને પ્રગટ કરીએ છીએ, જે યહૂદીઓને ઠોકરરૂપ અને વિદેશીઓને મૂખઁતારૂપ છે.</p>"
+  },
+  {
+    "content_id": "10046001024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:24",
+    "media_type": "Text",
+    "index_reference": "46001024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;પણ જેને ઈશ્વરે તેડયા છે એટલે કે યહૂદીઓ અને ગ્રીકો બંને, તેમના માટે મસીહ ઈશ્વરનું સામર્થ્ય અને ઈશ્વરનું જ્ઞાન છે.</p>"
+  },
+  {
+    "content_id": "10046001025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:25",
+    "media_type": "Text",
+    "index_reference": "46001025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;કેમકે માણસોના જ્ઞાન કરતા ઈશ્વરની મૂર્ખતામાં વિશેષ જ્ઞાન છે. અને માણસોની શકિત કરતા ઈશ્વરની નિર્બળતામાં વિશેષ શકિત છે.</p>"
+  },
+  {
+    "content_id": "10046001026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:26",
+    "media_type": "Text",
+    "index_reference": "46001026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;ભાઈઓ અને બહેનો, જયારે તમને બોલાવવામાં આવ્યા ત્યારે તમે કેવાં હતા તે વિશે વિચારો. તમારામાંના ઘણાં માનવીય ધોરણ પ્રમાણે જ્ઞાનીઓ ન હતા; ઘણા પ્રભાવશાળી ન હતા; ઘણા માનવંતા ન હતા.</p>"
+  },
+  {
+    "content_id": "10046001027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:27",
+    "media_type": "Text",
+    "index_reference": "46001027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;પણ જ્ઞાનીઓને શરમાવવા માટે ઈશ્વરે જગતના મૂખોઁને પસંદ કયાઁ, શક્તિમાનોને શરમાવા માટે જગતના નબળાઓને પસંદ કયાઁ.</p>"
+  },
+  {
+    "content_id": "10046001028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:28",
+    "media_type": "Text",
+    "index_reference": "46001028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;ઈશ્વરે આ જગતમાં નમ્ર અને તુચ્છ ગણેલી વસ્તુઓ, અને જે નથી તેને પસંદ કરી, જેથી જે છે તેને નષ્ટ કરી શકાય.</p>"
+  },
+  {
+    "content_id": "10046001029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:29",
+    "media_type": "Text",
+    "index_reference": "46001029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;એટલા માટે કે તેમની આગળ કોઇ ગર્વ ન કરે.</p>"
+  },
+  {
+    "content_id": "10046001030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:30",
+    "media_type": "Text",
+    "index_reference": "46001030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;તેને કારણે જ તમે મસીહ ઈસુમાં છો, જે આપણા માટે ઈશ્વર તરફથી જ્ઞાન બન્યા છે, એટલે કે આપણું ન્યાયીપણું, પવિત્રતા અને ઉધ્ધાર.</p>"
+  },
+  {
+    "content_id": "10046001031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 1:31",
+    "media_type": "Text",
+    "index_reference": "46001031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;તેથી જેમ લખેલું છે તેમ: “જો કોઈ અભિમાન કરે તો તે પ્રભુમાં અભિમાન કરે.”</p>"
+  },
+  {
+    "content_id": "10046002001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:1",
+    "media_type": "Text",
+    "index_reference": "46002001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;ભાઈઓ અને બહેનો, મારી સાથે પણ એવું જ બન્યું, જયારે હું તમારી પાસે આવ્યો ત્યારે મેં તમને ઈશ્વર વિશેની સાક્ષી પ્રગટ કરતી વખતે મે વાકછટા કે માનવીય જ્ઞાન બતાવ્યું નહિ.</p>"
+  },
+  {
+    "content_id": "10046002002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:2",
+    "media_type": "Text",
+    "index_reference": "46002002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;કેમકે મેં તમારી સાથે રહીને ઈસુ મસીહ અને તેમને ક્રૂસ પર જડાયેલા સિવાય બીજું કંઇજ ન જાણવાનો નિણઁય કયોઁ હતો.</p>"
+  },
+  {
+    "content_id": "10046002003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:3",
+    "media_type": "Text",
+    "index_reference": "46002003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;હું તમારી પાસે નિર્બળતામાં બીક અને ધ્રુજારી સાથે આવ્યો હતો.</p>"
+  },
+  {
+    "content_id": "10046002004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:4",
+    "media_type": "Text",
+    "index_reference": "46002004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;મારો સંદેશો અને મારો ઉપદેશ જ્ઞાન અને સમજાવ ભયાઁ શબ્દોથી ન હતો, પણ આત્માના સામથ્યઁનાં પ્રમાણ પર હતો.</p>"
+  },
+  {
+    "content_id": "10046002005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:5",
+    "media_type": "Text",
+    "index_reference": "46002005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;જેથી તમારો વિશ્વાસ માણસોનાં જ્ઞાન પર નહિ પણ ઈશ્વરના સામથ્યઁ પર હોય.</p>"
+  },
+  {
+    "content_id": "10046002006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:6",
+    "media_type": "Text",
+    "index_reference": "46002006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;પણ, અમે પરીપકવ લોકોમાં જ્ઞાનનો સંદેશો બોંલીએ છીએ, પણ આ જમાનાનું જ્ઞાન નહિ કે આ જમાનાનાં નાશ પામનાર અધિકારીઓનું જ્ઞાન નથી.</p>"
+  },
+  {
+    "content_id": "10046002007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:7",
+    "media_type": "Text",
+    "index_reference": "46002007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;ના, અમે ઈશ્વરનું જ્ઞાન, ગુપ્ત રહસ્ય, અને આપણા મહિમા માટે ઈશ્વરે જે સમય શરૂ થાય તે પહેલાં નક્કી કર્યુ હતુ તે જાહેર કરીએ છીએ.</p>"
+  },
+  {
+    "content_id": "10046002008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:8",
+    "media_type": "Text",
+    "index_reference": "46002008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;આ જમાનાનાં સત્તાધીશો તે સમજી શક્યાં નથી, કેમકે જો તેઓ સમજી શક્યાં હોત, તો તેઓએ ગૌરવવાન પ્રભુને ક્રૂસે જડયાંં ન હોત.</p>"
+  },
+  {
+    "content_id": "10046002009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:9",
+    "media_type": "Text",
+    "index_reference": "46002009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;પણ જેમ લખેલું છે: “જે વાનાં આંખે જોયા નથી, અને સાંભળ્યાં નથી, અને માણસનાં મનમાં પેઠાં નથી” જે બાબતો ઈશ્વરે પોતાના પર પ્રેમ રાખનારાઓ માટે તૈયાર કરેલી છે.</p>"
+  },
+  {
+    "content_id": "10046002010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:10",
+    "media_type": "Text",
+    "index_reference": "46002010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;આ વાતો ઈશ્વરે પોતાના આત્મા દ્વારા આપણને પ્રગટ કરી છે. આત્મા બધી બાબતોને, ઇશ્વરનાં ઊંડા વિચારોને પણ શોધે છે.</p>"
+  },
+  {
+    "content_id": "10046002011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:11",
+    "media_type": "Text",
+    "index_reference": "46002011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;કેમકે કોઈ પણ માણસની વાતો તેનામાં જે આત્મા સિવાય કોણ જાણે છે? તેવીજ રીતે ઈશ્વરના આત્મા સિવાય ઈશ્વરની વાતો બીજું કોઈ જાણતું નથી.</p>"
+  },
+  {
+    "content_id": "10046002012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:12",
+    "media_type": "Text",
+    "index_reference": "46002012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;આપણે જગતનો આત્મા નહિ, પણ જે આત્મા ઈશ્વર તરફથી છે તે પામ્યા છે. જેથી આપણે સમજી શકીએ કે ઈશ્વરે આપણને વિના મૂલ્યે શું આપ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046002013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:13",
+    "media_type": "Text",
+    "index_reference": "46002013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;માનવી જ્ઞાન દ્ઘારા શીખવેલી ભાષામાં નહિ, પણ આત્મા દ્ઘારા શીખવેલા શબ્દોથી આત્મિક વાસ્તવિકતાઓ સમજાવીએ છીએ.</p>"
+  },
+  {
+    "content_id": "10046002014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:14",
+    "media_type": "Text",
+    "index_reference": "46002014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;જે વ્યકિતમાં આત્મા નથી તે ઈશ્વરના આત્મા તરફથી આવતી વાતો સ્વીકારતો નથી, પણ તેને તે મૂર્ખતા ભરેલી લાગે છે. અને તેને સમજી શકતો નથી કેમકે તેઓ ફકત આત્માથી જ પારખી શકાય છે.</p>"
+  },
+  {
+    "content_id": "10046002015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:15",
+    "media_type": "Text",
+    "index_reference": "46002015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;માણસ આત્માથી બધી બાબતોનો ન્યાય કરે છે, પણ એવી વ્યક્તિ ફકત માનવીય ન્યાયને આધીન નથી.</p>"
+  },
+  {
+    "content_id": "10046002016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 2:16",
+    "media_type": "Text",
+    "index_reference": "46002016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;માટે, “પ્રભુનું મન કોણે જાણ્યું છે? કે તે તેને શીખવી શકે,” પણ અમને તો મસીહનું મન છે.</p>"
+  },
+  {
+    "content_id": "10046003001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:1",
+    "media_type": "Text",
+    "index_reference": "46003001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;ભાઈઓ અને બહેનો, જેમ આત્મિક લોકોની સાથે વાત કરી શકયો નહિ પણ જેમ દુન્યવી લોકોની સાથે મસીહમાં બાળકની જેમ.</p>"
+  },
+  {
+    "content_id": "10046003002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:2",
+    "media_type": "Text",
+    "index_reference": "46003002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;મેં તમને દૂધથી પોષ્યા, નહિ કે ભારે ખોરાકથી, કારણ કે હજુ સુધી તેને માટે તમે તૈયાર ન હતા અને ખરેખર હજુ પણ તૈયાર નથી.</p>"
+  },
+  {
+    "content_id": "10046003003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:3",
+    "media_type": "Text",
+    "index_reference": "46003003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;કેમકે તમે હજી સુધી દુન્યવી છો કેમકે હજુ સુધી તમારામાં ઈષાઁ અને ઝધડા છે, તો શું તમે દુન્યવી નથી? શું તમે માણસોની જેમ વતઁતા નથી?</p>"
+  },
+  {
+    "content_id": "10046003004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:4",
+    "media_type": "Text",
+    "index_reference": "46003004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;કેમકે કોઈ કહે છે કે, “હું પાઉલનો છું,” અને બીજો કહે છે કે “હું અપોલસનો છું,” ત્યારે શું તમે ફકત માણસો નથી.</p>"
+  },
+  {
+    "content_id": "10046003005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:5",
+    "media_type": "Text",
+    "index_reference": "46003005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;છેવટે અપોલસ કોણ છે? અને પાઉલ શું છે? ફકત સેવકો જેમનાં દ્ઘારા તમે વિશ્વાસ કયોઁ, જેમ દરેકને પ્રભુએ સોંપ્યું તેમ સેવા કરી.</p>"
+  },
+  {
+    "content_id": "10046003006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:6",
+    "media_type": "Text",
+    "index_reference": "46003006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;મેં બી વાવ્યું, અને અપોલસે તેને પાણી પાયુ, પરંતુ વૃધ્ધિ તો ઈશ્વરે જ આપી.</p>"
+  },
+  {
+    "content_id": "10046003007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:7",
+    "media_type": "Text",
+    "index_reference": "46003007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;તેથી વાવનાર કે પાણી પાનાર કોઈ નથી, પણ દરેકને વૃધ્ધિ આપનાર ઈશ્વર છે.</p>"
+  },
+  {
+    "content_id": "10046003008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:8",
+    "media_type": "Text",
+    "index_reference": "46003008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;વાવનાર અને પાણી પાનાર બંનેનો એક જ હેતુ છે અને પ્રત્યેકને તેમના પરિશ્રમ પ્રમાણે બદલો મળશે.</p>"
+  },
+  {
+    "content_id": "10046003009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:9",
+    "media_type": "Text",
+    "index_reference": "46003009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;કેમકે આપણે ઈશ્વરની સેવામાં સહકાર્યકરો છીએ, તમે ઈશ્વરની ખેતી અને ઈશ્વરની ઈમારત છો.</p>"
+  },
+  {
+    "content_id": "10046003010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:10",
+    "media_type": "Text",
+    "index_reference": "46003010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;ઈશ્વરે તેમની કૃપાથી મેં એક કુશળ મિસ્ત્રી તરીકે મે પાયો નાખ્યો અને તેના પર બીજો બાંધે છે પણ દરેકે કાળજી રાખીને બાંધવું.</p>"
+  },
+  {
+    "content_id": "10046003011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:11",
+    "media_type": "Text",
+    "index_reference": "46003011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;માટે નંખાયેલો પાયો ઈસુ મસીહ છે, તે સિવાય બીજો કોઈ નાખી શક્તું નથી.</p>"
+  },
+  {
+    "content_id": "10046003012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:12",
+    "media_type": "Text",
+    "index_reference": "46003012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;જો કોઇ આ પાયા પર સોનું, ચાંદી તથા કિમતી પથ્થરો, લાકડાંનો કે, ઘાસનો કે પરાળનો ઉપયોગ કરીને બાંધે છે.</p>"
+  },
+  {
+    "content_id": "10046003013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:13",
+    "media_type": "Text",
+    "index_reference": "46003013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;તેમનું કામ કેવું છે તે પ્રગટ કરવામાં આવશે, કેમકે તે દિવસે તેને પ્રકાશમાં લાવશે અને અગ્નિથી તે પ્રગટ કરવામાં આવશે, અને દરેકનું કામ કેવું છે તે અગ્નિ પારખશે.</p>"
+  },
+  {
+    "content_id": "10046003014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:14",
+    "media_type": "Text",
+    "index_reference": "46003014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;પછી જેનું બાંધકામ ટકી રહેશે તે બાંધનારને ઈનામ મળશે.</p>"
+  },
+  {
+    "content_id": "10046003015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:15",
+    "media_type": "Text",
+    "index_reference": "46003015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;જો તે બળી જાય તો બાળનારને નુકશાન થશે, પણ તે બચી જશે, પણ તે જાણે કે અગ્નિમાંથી બચેલા જેવો થશે.</p>"
+  },
+  {
+    "content_id": "10046003016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:16",
+    "media_type": "Text",
+    "index_reference": "46003016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;શું તમે નથી જાણતા કે તમે પોતે ઈશ્વરનું મંદિર છો, અને ઈશ્વરનો આત્મા તમારાંમાં રહે છે?</p>"
+  },
+  {
+    "content_id": "10046003017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:17",
+    "media_type": "Text",
+    "index_reference": "46003017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;જો કોઈ ઈશ્વરનાં મંદિરનો નાશ કરે છે, તો ઈશ્વર તેનો નાશ કરશે; કેમકે ઇશ્વરનું મંદિર પવિત્ર છે અને એ મંદિર તમે છો.</p>"
+  },
+  {
+    "content_id": "10046003018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:18",
+    "media_type": "Text",
+    "index_reference": "46003018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;તમે પોતાને ન છેતરો, જો તમારાંમાંનો કોઇ એવું માને છે કે તમે આ યુગના ધોરણ પ્રમાણે જ્ઞાની છો, તો તેણે “મૂર્ખ” થવું, જેથી તે જ્ઞાની બની શકે.</p>"
+  },
+  {
+    "content_id": "10046003019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:19",
+    "media_type": "Text",
+    "index_reference": "46003019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;કેમકે આ જગતનું જ્ઞાન ઈશ્વરની દ્રષ્ટિમાં મૂર્ખતા છે: “જેમ લખેલું છે કે જ્ઞાનીઓને તેમની ચાલાકીમાં સપડાવે છે.”</p>"
+  },
+  {
+    "content_id": "10046003020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:20",
+    "media_type": "Text",
+    "index_reference": "46003020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;અને ફરીથી, “પ્રભુ જાણે છે કે જ્ઞાનીઓના વિચારો વ્યથઁ છે”</p>"
+  },
+  {
+    "content_id": "10046003021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:21",
+    "media_type": "Text",
+    "index_reference": "46003021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;તો પછી માણસના આગેવાન વિશે અભિમાન ન કરવું, કેમકે બધા વાનાં તમારાં છે.</p>"
+  },
+  {
+    "content_id": "10046003022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:22",
+    "media_type": "Text",
+    "index_reference": "46003022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;પાઉલ, અપોલસ અને કેફા કે જગત, જીવન, મૃત્યુ, વતઁમાન કે ભવિષ્ય બધા તમારા છે.</p>"
+  },
+  {
+    "content_id": "10046003023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 3:23",
+    "media_type": "Text",
+    "index_reference": "46003023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;અને તમે મસીહના છો અને મસીહ ઈશ્વરના છે.</p>"
+  },
+  {
+    "content_id": "10046004001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:1",
+    "media_type": "Text",
+    "index_reference": "46004001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;તો, પછી, દરેક માણસે અમને મસીહના સેવકો ગણવાં જોઈએ: મસીહના સેવકો તરીકે અમે ઈશ્વરે પ્રગટ કરેલાં મમોઁના કારભારી છીએ.</p>"
+  },
+  {
+    "content_id": "10046004002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:2",
+    "media_type": "Text",
+    "index_reference": "46004002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;હવે જેમને સોંપવામાં આવેલું છે તે પ્રમાણે તેઓએ વિશ્વાસુ થવું જરૂરી છે.</p>"
+  },
+  {
+    "content_id": "10046004003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:3",
+    "media_type": "Text",
+    "index_reference": "46004003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;તમારા દ્ગારા કે કોઇ માનવીય અદાલત દ્ઘારા મારો ન્યાય કરવામાં આવે તો મને કંઇ પડી નથી; ખરેખર, હું મારો પોતાનો ન્યાય કરતો નથી.</p>"
+  },
+  {
+    "content_id": "10046004004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:4",
+    "media_type": "Text",
+    "index_reference": "46004004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;મારો અંતરઆત્મા મને દોષિત ઠરાવતો નથી. તોપણ તેથી હું ન્યાય ઠરતો નથી મારો. ન્યાય કરનાર તે પ્રભુ છે.</p>"
+  },
+  {
+    "content_id": "10046004005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:5",
+    "media_type": "Text",
+    "index_reference": "46004005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;તેથી સમય પહેલાં એટલે કે પ્રભુનું પુનરાગમન થાય તે પહેલાં કોઈનો ન્યાય ન કરો; કેમકે તે અંધકારમાં રહેલી ગુપ્ત વાતોને પ્રકાશમાં લાવશે અને હૃદયની ધારણાઓ બહાર પાડશે. તે સમયે ઈશ્વર તરફથી દરેક વ્યક્તિ પોતાની પ્રશંસા પામશે.</p>"
+  },
+  {
+    "content_id": "10046004006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:6",
+    "media_type": "Text",
+    "index_reference": "46004006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;હવે, ભાઈઓ અને બહેનો, આ વાતો તમારા હિત માટે મેં દ્રષ્ટાંતરૂપે મેં મારો અને અપોલસનો દાખલો આપ્યો છે, જેથી તમે અમારા દાખલા પરથી શીખો, “જે લખેલું છે તેની બહાર જવું નહિ.” એટલે તમે આપણામાંના એકના અનુયાયી બનીને બીજાની વિરુધ્ધ કોઈ અભિમાન ન કરે.</p>"
+  },
+  {
+    "content_id": "10046004007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:7",
+    "media_type": "Text",
+    "index_reference": "46004007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;તમને એકબીજાથી અલગ કોણ કરે છે? અને તમને મળ્યું ન હોય એવું તમારી પાસે શું છે? અને જો તે તમને મળ્યું હોય, તો મળ્યું ન હોય એમ તમે કેમ અભિમાન કરો છો?</p>"
+  },
+  {
+    "content_id": "10046004008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:8",
+    "media_type": "Text",
+    "index_reference": "46004008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;તમારી પાસે પહેલેથીજ બધું જ છે જે તમે ઈચ્છો છો! તમે પહેલેથીજ ધનવાન બની ગયા છો! તમે રાજ કરવા લાગ્યા છો, અને તે પણ અમારા વિના! હું કેવું ઈચ્છું છું કે તમે ખરેખર રાજ કરવાનું શરૂ કર્યુ હોત જેથી અમે પણ તમારી સાથે રાજ કરત!</p>"
+  },
+  {
+    "content_id": "10046004009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:9",
+    "media_type": "Text",
+    "index_reference": "46004009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;કારણ કે મને લાગે છે કે અમને પ્રેષિતોને ઈશ્વરે મૃત્યુદંડ પામનારાની જેમ, જેમને અખાડામાં રજૂ કયાઁ છે. અમે આખા જગત માટે, માણસો અને દૂતોની દ્રષ્ટિમાં અમે તમાશારૂપ બન્યા છીએ.</p>"
+  },
+  {
+    "content_id": "10046004010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:10",
+    "media_type": "Text",
+    "index_reference": "46004010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;અમે મસીહને લીધે મૂખઁ છીએ, પણ તમે મસીહમાં ઘણા બુધ્ધિમાન છો! અમે નબળાં છીએ, પણ તમે બળવાન છો! તમે માન પામનારા છો, પણ અમે અપમાન!</p>"
+  },
+  {
+    "content_id": "10046004011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:11",
+    "media_type": "Text",
+    "index_reference": "46004011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;આજ સુધી અમે ભૂખ્યા અને તરસ્યા છીએ, વસ્ત્રો પૂરતાં નથી, અમારી સાથે ખરાબ વતઁન કરવામાં આવે છે, અમે બેઘર છીએ,</p>"
+  },
+  {
+    "content_id": "10046004012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:12",
+    "media_type": "Text",
+    "index_reference": "46004012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;અમે અમારા પોતાના હાથે સખત પરિશ્રમ કરીએ છીએ. જ્યારે અમને શાપ આપે છે, ત્યારે અમે આશીઁવાદ આપીએ છીએ; જ્યારે અમારી સતાવણી થાય છે, ત્યારે અમે સહન કરીએ છીએ;</p>"
+  },
+  {
+    "content_id": "10046004013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:13",
+    "media_type": "Text",
+    "index_reference": "46004013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;જ્યારે અમારી નિંદા થાય છે, ત્યારે અમે દયાળુપણે જવાબ આપીએ છીએ. પૃથ્વીનો મેલ, જગતના કચરા જેવા છીએ, અમે આજ સુધી.</p>"
+  },
+  {
+    "content_id": "10046004014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:14",
+    "media_type": "Text",
+    "index_reference": "46004014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;તમને શરમિંદા બનાવવાં માટે નહિ પરંતુ મારાંં વહાલાં બાળકો ગણીને તમને ચેતવણી આપવાં માટે આ વાતો હું લખું છું.</p>"
+  },
+  {
+    "content_id": "10046004015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:15",
+    "media_type": "Text",
+    "index_reference": "46004015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;જો તમને મસીહમાં દસ હજાર શિક્ષક હોય, તોપણ તમને તમારાં ઘણાં પિતા નથી, કેમકે ઈસુ મસીહમાં સુસમાચાર દ્રારા હું તમારો પિતા થયો છું.</p>"
+  },
+  {
+    "content_id": "10046004016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:16",
+    "media_type": "Text",
+    "index_reference": "46004016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;તેથી હું તમને વિનંતી કરું છું કે મને અનુસરો.</p>"
+  },
+  {
+    "content_id": "10046004017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:17",
+    "media_type": "Text",
+    "index_reference": "46004017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;આટલા માટે જ મેં તિમોથીને તમારી પાસે મોકલ્યો છે. તે પ્રભુમાં મારો પ્રિય પુત્ર છે, જેને હું પ્રેમ કરું છું અને પ્રભુમાં વિશ્વાસુ છે. જેમ હું દરેક મંડળીમાં જે શિક્ષણ આપું છું તે મસીહ ઈસુમાં મારા વિશે તમને યાદ કરાવશે.</p>"
+  },
+  {
+    "content_id": "10046004018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:18",
+    "media_type": "Text",
+    "index_reference": "46004018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;જાણે હું તમારી પાસે આવવાનો ન હોઉં તેમ સમજીને તમારાંમાંના કેટલાક ઘમંડી બની ગયા છે.</p>"
+  },
+  {
+    "content_id": "10046004019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:19",
+    "media_type": "Text",
+    "index_reference": "46004019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;પણ ઈશ્વરની ઈચ્છા હશે તો હું જલદી તમારી પાસે આવીશ, પછી હું જોઈશ કે આ ઘમંડી લોકો કેવી વાત કરે છે, પણ તેમની પાસે શું શક્તિ છે.</p>"
+  },
+  {
+    "content_id": "10046004020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:20",
+    "media_type": "Text",
+    "index_reference": "46004020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;કેમકે ઈશ્વરનું રાજ્ય બોલવામાં નથી, પણ સામર્થ્યમાં છે.</p>"
+  },
+  {
+    "content_id": "10046004021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 4:21",
+    "media_type": "Text",
+    "index_reference": "46004021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;તમે શું પસંદ કરશો? શું હું તમારી પાસે શિસ્તતાની સોટી લઈને આવું તે કે પછી પ્રેમ અને નમ્રતા સાથે આવું?</p>"
+  },
+  {
+    "content_id": "10046005001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:1",
+    "media_type": "Text",
+    "index_reference": "46005001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;ખરેખર મને કહેવામાં આવ્યું છે કે તમારામાં વ્યભિચાર છે, અને તે વળી એવો વ્યભિચાર કે જે વિધમીઁઓમાં પણ સહન કરતાં નથી: એક માણસ પોતાની સાવકી માને રાખે છે.</p>"
+  },
+  {
+    "content_id": "10046005002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:2",
+    "media_type": "Text",
+    "index_reference": "46005002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;એમ છતાં એ બાબતમાં તમે શોક કયાઁને બદલે ગર્વ કરો છો જે એ કામ કરી રહ્યાં છે તેને તમારી સગંતમાંથી દૂર કરવો જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046005003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:3",
+    "media_type": "Text",
+    "index_reference": "46005003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;હું શારીરિક રીતે હાજર નથી, પણ આત્મામાં તમારી સાથે છું. અને જે તમારી સાથે આ રીતે હાજર છે, મેં પ્રભુ ઈસુના નામે કામ કરનારનો ન્યાય કરી દીધો છે.</p>"
+  },
+  {
+    "content_id": "10046005004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:4",
+    "media_type": "Text",
+    "index_reference": "46005004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;તેથી જયારે તમે ભેગા થાવ છો ત્યારે આત્મામાં હું તમારી સાથે છું, અને પ્રભુ ઈસુનું સામથ્યઁ હાજર હોય છે,</p>"
+  },
+  {
+    "content_id": "10046005005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:5",
+    "media_type": "Text",
+    "index_reference": "46005005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;એવા માણસના દેહને નાશને સારું શેતાનનાં હાથમાં સોંપી દો, જેથી પ્રભુના દિવસે તેનો આત્મા બચી જાય.</p>"
+  },
+  {
+    "content_id": "10046005006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:6",
+    "media_type": "Text",
+    "index_reference": "46005006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;તમે અભિમાન રાખો છો તે સારું નથી. થોડું ખમીર આખા લોટને ફૂલાવે છે, તે શું તમે નથી જાણતાં?</p>"
+  },
+  {
+    "content_id": "10046005007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:7",
+    "media_type": "Text",
+    "index_reference": "46005007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;જૂના ખમીરને કાઢી નાંખો, જેથી તમે બેખમીર નવા લોટરૂપ થઈ જાઓ, કેમકે આપણા પાસ્ખાપવઁનું હલવાન, મસીહનું બલિદાન આપવામાં આવ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046005008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:8",
+    "media_type": "Text",
+    "index_reference": "46005008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;તેથી આપણે એ પવઁ જૂના ખમીરથી નહિ, એટલે કે પાપ અને દુષ્ટતાના ખમીરથી નહિ, પણ નિખાલસપણાની તથા સત્યની બેખમીર રોટલીથી ઉજવીએ.</p>"
+  },
+  {
+    "content_id": "10046005009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:9",
+    "media_type": "Text",
+    "index_reference": "46005009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;મેં તમને મારા પત્ર દ્વારા જણાવ્યું હતું કે તમારે વ્યભિચારીઓની સોબત ન કરો.</p>"
+  },
+  {
+    "content_id": "10046005010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:10",
+    "media_type": "Text",
+    "index_reference": "46005010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;આ દુનિયાનાં વ્યભિચારીઓ, લોભીઓ, છેતરપીંડી કરનારાઓ, કે મૂર્તિપૂજકો મારો એ અથઁ નથી. એમ હોય તો તમારે જગતમાંથી નીકળી જવું પડે.</p>"
+  },
+  {
+    "content_id": "10046005011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:11",
+    "media_type": "Text",
+    "index_reference": "46005011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;પણ હવે હું તમને એ લખી રહ્યો છું કે, જેઓ ભાઈઓ અને બહેનો કહેવાય છે, પણ જો કોઇ વ્યભિચારી, લોભી, મૂતિઁપૂજક, નિંદાખોર, દારૂડિયા, કે છેતરપિંડી કરનારા હોય, તેઓની સાથે તમારે સંબંધ ન રાખવો એવાની સાથે ખાવું પણ નહિ.</p>"
+  },
+  {
+    "content_id": "10046005012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:12",
+    "media_type": "Text",
+    "index_reference": "46005012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;મંડળીના બહારનાં લોકોનો ન્યાય કરવાનું મારે શું કામ છે? મંડળીની અંદર છે તેઓનો ન્યાય તમે નથી કરતા શું?</p>"
+  },
+  {
+    "content_id": "10046005013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 5:13",
+    "media_type": "Text",
+    "index_reference": "46005013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;જેઓ બહાર છે તેઓનો ન્યાય ઈશ્વર કરે છે. “તમારામાંથી દુષ્ટ વ્યક્તિને દૂર.”</p>"
+  },
+  {
+    "content_id": "10046006001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:1",
+    "media_type": "Text",
+    "index_reference": "46006001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;તમારાંમાંના કોઈને બીજા સાથે તકરાર થઇ હોય, તો શું તમે તેને પ્રભુના લોકોની પાસે જવાને બદલે અધમીઁઓની પાસે ન્યાય માટે લઇ જવાની હિંમત કરો છો?</p>"
+  },
+  {
+    "content_id": "10046006002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:2",
+    "media_type": "Text",
+    "index_reference": "46006002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;પ્રભુના લોકો જગતનો ન્યાય કરશે એ શું તમે જાણતા નથી? અને જો તમારે જગતનો ન્યાય કરવાનો હોય, તો શું તમે નજીવી બાબતોનો ન્યાય કરવા યોગ્ય નથી?</p>"
+  },
+  {
+    "content_id": "10046006003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:3",
+    "media_type": "Text",
+    "index_reference": "46006003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;આપણે દૂતોનો પણ ન્યાય કરવાનાં છીએ એ શું તમે જાણતા નથી? તો પછી આ જીવનની બાબતો તો કેટલી વિશેષ છે!</p>"
+  },
+  {
+    "content_id": "10046006004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:4",
+    "media_type": "Text",
+    "index_reference": "46006004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;માટે જો તમને આવી બાબતો વિષે તકરાર થાય, તો શું તમે એવા લોકો પાસે નિણઁય માંગો છો જેમનાં જીવનનો મંડળીમાં તિરસ્કાર કરવામાં આવે છે?</p>"
+  },
+  {
+    "content_id": "10046006005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:5",
+    "media_type": "Text",
+    "index_reference": "46006005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;હું તમને શરમિંદા બનાવવાં માગું છું. ભાઈ ભાઈની વચ્ચે ન્યાય કરી શકે એવો એક પણ બુધ્ધિમાન માણસ શું તમારી મંડળીમાં નથી!</p>"
+  },
+  {
+    "content_id": "10046006006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:6",
+    "media_type": "Text",
+    "index_reference": "46006006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;પણ એવું કરવાને બદલે વિશ્વાસીઓ એકબીજાને કોર્ટમાં ઘસડી જાય છે અને તે પણ અવિશ્વાસીઓની આગળ!</p>"
+  },
+  {
+    "content_id": "10046006007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:7",
+    "media_type": "Text",
+    "index_reference": "46006007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;તમારામાં મુકદમા છે એનો અથઁ કે તમે પહેલેથીજ પૂરેપૂરા હારી ગયા છો. અન્યાય સહન કરતા નથી? કેમ છેતરપિંડી કરતા નથી?</p>"
+  },
+  {
+    "content_id": "10046006008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:8",
+    "media_type": "Text",
+    "index_reference": "46006008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;તેના બદલે, તમે પોતે છેતરપિંડી કરીને અન્યાય કરો છો. અને તે વળી તમારા ભાઈઓ અને બહેનો સાથે કરો છો</p>"
+  },
+  {
+    "content_id": "10046006009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:9",
+    "media_type": "Text",
+    "index_reference": "46006009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;શું તમે નથી જાણતા કે દુષ્ટ લોકોને ઈશ્વરના રાજ્યમાં વારસો મળશે નહિ? છેતરાતા નહિ: લંપટો, મૂર્તિપૂજકો, વ્યભિચારીઓ, સજાતીય સંબંધ ધરાવનારાઓ,</p>"
+  },
+  {
+    "content_id": "10046006010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:10",
+    "media_type": "Text",
+    "index_reference": "46006010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;ચોરી, લોભ કરનારાં, દારૂડિયા, નિંદાખોરો અને લુંટ કરનારાઓનો ભાગ ઈશ્વરના રાજ્યમાં નથી.</p>"
+  },
+  {
+    "content_id": "10046006011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:11",
+    "media_type": "Text",
+    "index_reference": "46006011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;તમારાંમાંના કેટલાક એવા જ હતા. પણ તમે પ્રભુ ઈસુ મસીહ અને આપણા ઈશ્વરના આત્મા દ્વારા શુધ્ધ થયા, તમને પવિત્ર કરી ન્યાયી ઠરાવ્યા.</p>"
+  },
+  {
+    "content_id": "10046006012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:12",
+    "media_type": "Text",
+    "index_reference": "46006012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;“તમે કહો છો, મને કંઇ પણ કરવાનો અધિકાર છે,” પણ બધું જ લાભકારી નથી. “મને કંઈ પણ કરવાનો અધિકાર છે,” પણ હું કોઇને આધીન થવાનો નથી.</p>"
+  },
+  {
+    "content_id": "10046006013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:13",
+    "media_type": "Text",
+    "index_reference": "46006013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;તમે કહો છો કે, “ખોરાક પેટ માટે છે અને પેટ ખોરાક માટે છે, અને ઈશ્વર તે બંન્નેનો નાશ કરશે.” હવે શરીર વ્યભિચાર માટે નથી પણ પ્રભુને માટે છે, અને પ્રભુ શરીરને માટે.</p>"
+  },
+  {
+    "content_id": "10046006014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:14",
+    "media_type": "Text",
+    "index_reference": "46006014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;ઈશ્વરે પોતાના સામર્થ્યથી પ્રભુને મૃત્યુમાંથી સજીવન કર્યા, અને તે આપણને પણ સજીવન કરશે.</p>"
+  },
+  {
+    "content_id": "10046006015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:15",
+    "media_type": "Text",
+    "index_reference": "46006015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;તમારાંં શરીરો મસીહના અવયવો છે એ શું તમે જાણતા નથી? તો શું હું મસીહનાં અંગોને વેશ્યાનાં અંગો બનાવું? ના કદી નહિ!</p>"
+  },
+  {
+    "content_id": "10046006016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:16",
+    "media_type": "Text",
+    "index_reference": "46006016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;જો કોઈ માણસ વેશ્યાની સાથે જોડાય છે તો તે એક દેહ બને છે, એ શું તમે નથી જાણતા? કેમકે કહે છે તેમ, “તેઓ બન્ને એક દેહ બની જશે.”</p>"
+  },
+  {
+    "content_id": "10046006017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:17",
+    "media_type": "Text",
+    "index_reference": "46006017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;પણ જે કોઇ પ્રભુ સાથે જોડાય છે તે આત્મામાં તેમની સાથે એક થાય છે.</p>"
+  },
+  {
+    "content_id": "10046006018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:18",
+    "media_type": "Text",
+    "index_reference": "46006018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;વ્યભિચારથી નાશો. માણસ જે બીજા બધા પાપ કરે છે તે શરીરની બહાર છે પણ જે કોઇ વ્યભિચારનું પાપ કરે છે તે પોતાના શરીરની વિરુધ્ધનું પાપ કરે છે.</p>"
+  },
+  {
+    "content_id": "10046006019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:19",
+    "media_type": "Text",
+    "index_reference": "46006019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;શું તમે નથી જાણતા કે તમારું શરીર પવિત્ર આત્માનું મંદિર છે, જે તમારામાં રહે છે અને જે તમને ઈશ્વર તરફથી મળ્યું છે? તમે તમારા પોતાના નથી;</p>"
+  },
+  {
+    "content_id": "10046006020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 6:20",
+    "media_type": "Text",
+    "index_reference": "46006020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;તમને મૂલ્ય આપીને ખરીદવામાં આવ્યા હતા. તેથી તમારા શરીર વડે ઈશ્વરને માન આપો.</p>"
+  },
+  {
+    "content_id": "10046007001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:1",
+    "media_type": "Text",
+    "index_reference": "46007001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;હવે જે બાબતો માટે તમે લખી મોકલાવ્યું તેના વિશે: “પુરુષ માટે સ્ત્રી સાથે જાતીય સબંધ ન રાખવો તે સારું છે.”</p>"
+  },
+  {
+    "content_id": "10046007002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:2",
+    "media_type": "Text",
+    "index_reference": "46007002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;પરંતુ વ્યભિચાર ચાલી રહ્યો છે, તેથી દરેક પુરુષે પોતાની પત્ની સાથે, અને દરેક સ્ત્રીએ પોતાના પતિ સાથે જાતીય સબંધ બાંધવો જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046007003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:3",
+    "media_type": "Text",
+    "index_reference": "46007003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;પતિએ પોતાની પત્ની પ્રત્યેની પોતાની લગ્નની ફરજ બજાવવી જોઈએ તે પ્રમાણે પત્નીએ તેના પતિ પ્રત્યે.</p>"
+  },
+  {
+    "content_id": "10046007004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:4",
+    "media_type": "Text",
+    "index_reference": "46007004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;પત્નીને પોતાના શરીર પર અધિકાર નથી પણ તેના પતિને સ્વાધીન થાય. એ જ પ્રમાણે પતિને પણ પોતાના શરીર પર સંપૂર્ણ અધિકાર નથી, તે તેની પત્નીને સ્વાધીન થાય.</p>"
+  },
+  {
+    "content_id": "10046007005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:5",
+    "media_type": "Text",
+    "index_reference": "46007005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;એકબીજાથી અલગ ન થાવ, સિવાય કે પરસ્પર સંમતીથી અને થોડા સમય માટે, જેથી તમે પ્રાથઁનામાં પોતાને સમપિઁત કરી શકો છો. પછી ફરીથી ભેગા થાઓ જેથી શેતાન તમારા પર પોતાના પરના નિયંત્રણના કારણે તમને લલચાવે નહિ.</p>"
+  },
+  {
+    "content_id": "10046007006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:6",
+    "media_type": "Text",
+    "index_reference": "46007006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;હું આ આજ્ઞા તરીકે નહિ, પણ છૂટ તરીકે કહું છું.</p>"
+  },
+  {
+    "content_id": "10046007007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:7",
+    "media_type": "Text",
+    "index_reference": "46007007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;હું ઇચ્છું છું કે દરેક જણ મારા જેવો થાય. પણ દરેકને ઈશ્વર તરફથી પોતાનું દાન છે; એકને આ દાન છે, બીજાને બીજું.</p>"
+  },
+  {
+    "content_id": "10046007008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:8",
+    "media_type": "Text",
+    "index_reference": "46007008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;હવે હું અપરિણીત અને વિધવાઓને કહું છું: તેમના માટે અપરિણીત રહેવું સારું છે જેમ હું છું તેમ.</p>"
+  },
+  {
+    "content_id": "10046007009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:9",
+    "media_type": "Text",
+    "index_reference": "46007009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;પણ જો તમે સંયમ રાખી શકતા ન હો, તો તેઓ પરણે. બળવા કરતાં પરણવું વધારે સારું છે.</p>"
+  },
+  {
+    "content_id": "10046007010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:10",
+    "media_type": "Text",
+    "index_reference": "46007010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;હવે પરણેલાઓને હું આજ્ઞા આપું છું (હું તો નહિ પણ પ્રભુ) પતિ પોતાની પત્નીથી અલગ ન થાય.</p>"
+  },
+  {
+    "content_id": "10046007011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:11",
+    "media_type": "Text",
+    "index_reference": "46007011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;પરંતુ જો થાય તો, તે અપરિણીત રહે અથવા તેના પતિ સાથે સમાધાન કરે. અને પતિ પોતાની પત્નીને છૂટાછેડા ન આપે.</p>"
+  },
+  {
+    "content_id": "10046007012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:12",
+    "media_type": "Text",
+    "index_reference": "46007012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;બાકીનાને હું આ કહું છું (હું નહિ પણ પ્રભુ): જો કોઇ ભાઈને અવિશ્વાસી પત્ની છે અને તે તેની સાથે રહેવા માગે છે તો તે તેને છૂટાછેડા આપે નહિ.</p>"
+  },
+  {
+    "content_id": "10046007013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:13",
+    "media_type": "Text",
+    "index_reference": "46007013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;અને જો કોઈ પત્નીને અવિશ્વાસી પતિ હોય અને તે તેની સાથે રહેવા માગતો હોય, તો પત્નીએ તેને ત્યજી દેવો નહિ.</p>"
+  },
+  {
+    "content_id": "10046007014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:14",
+    "media_type": "Text",
+    "index_reference": "46007014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;કેમકે અવિશ્વાસી પતિ તેની પત્નીથી શુધ્ધ થયો છે, અને અવિશ્વાસી પત્ની તેના વિશ્વાસી પતિથી શુધ્ધ થઇ છે નહિ તો તમારા બાળકો અશુધ્ધ હોત, પણ જેમ છે તેમ તેઓ પવિત્ર છે.</p>"
+  },
+  {
+    "content_id": "10046007015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:15",
+    "media_type": "Text",
+    "index_reference": "46007015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;પરંતુ જો અવિશ્વાસી હોય તો તેને રહેવા દો. આવી પરિસ્થિતિમાં ભાઈ કે બહેન બંધાયેલો નથી; પ્રભુને આપણને શાંતિમાં રહેવાને તેડયા છે.</p>"
+  },
+  {
+    "content_id": "10046007016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:16",
+    "media_type": "Text",
+    "index_reference": "46007016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;પત્ની, તું તારા પતિને બચાવીશ કે નહિ એ તું કેવી રીતે જાણી શકે? અથવા, પતિ, તું તારી પત્નીને બચાવીશ કે નહિ એ તું કેવી રીતે જાણી શકે?</p>"
+  },
+  {
+    "content_id": "10046007017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:17",
+    "media_type": "Text",
+    "index_reference": "46007017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;તેમ છતાં, દરેક વ્યક્તિએ પ્રભુએ જે રાખ્યા છે, અને જે પરિસ્થિતીમાં ઈશ્વરે તેને બોલાવ્યો છે તે જ પરિસ્થિતીમાં વિશ્વાસી તરીકે જીવવું જોઈએ. આ નિયમ હું બધી મંડળીઓને આપું છું.</p>"
+  },
+  {
+    "content_id": "10046007018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:18",
+    "media_type": "Text",
+    "index_reference": "46007018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;શું કોઇ માણસને બોલાવવામાં આવ્યો ત્યારે તેની સુન્નત થઇ ગઇ હતી? શું કોઇ માણસને બોલાવવામાં આવ્યો ત્યારે તેની સુન્નત ન થવી જોઈએ?</p>"
+  },
+  {
+    "content_id": "10046007019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:19",
+    "media_type": "Text",
+    "index_reference": "46007019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;સુન્નત કંઈ નથી અને બેસુન્નત કંઈ નથી. ઈશ્વરની આજ્ઞાનું પાલન કરવું એ જ મહત્વનું છે.</p>"
+  },
+  {
+    "content_id": "10046007020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:20",
+    "media_type": "Text",
+    "index_reference": "46007020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;ઈશ્વર કોઈ માણસને તેડું આપે ત્યારે તે જે સ્થિતિમાં હોય, તેમાં તે ચાલુ રહે.</p>"
+  },
+  {
+    "content_id": "10046007021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:21",
+    "media_type": "Text",
+    "index_reference": "46007021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;જ્યારે તમને બોલાવ્યાં ત્યારે શું તમે ગુલામ હતા? તો કાંઈ વાંધો નહિ, પણ જો તમને મુક્ત થવાની તક મળતી હોય તો તે ઝડપી લો.</p>"
+  },
+  {
+    "content_id": "10046007022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:22",
+    "media_type": "Text",
+    "index_reference": "46007022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;કારણ કે જે વ્યકિત પ્રભુમાં વિશ્વાસ રાખવા માટે બોલાવવામાં આવ્યો હતો ત્યારે ગુલામ હતો તે પ્રભુનો સ્વતંત્ર વ્યકિત છે; તેવીજ રીતે, જે વ્યકિતને જ્યારે બોલાવવામાં આવ્યો ત્યારે તે સ્વતંત્ર હતો, હવે તે મસીહનો ગુલામ છે.</p>"
+  },
+  {
+    "content_id": "10046007023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:23",
+    "media_type": "Text",
+    "index_reference": "46007023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;કિંમત ચૂકવીને તમને ખરીદી લીધા છે. તેથી માણસોનાં ગુલામ બનશો નહિ.</p>"
+  },
+  {
+    "content_id": "10046007024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:24",
+    "media_type": "Text",
+    "index_reference": "46007024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;ભાઈઓ અને બહેનો, દરેક વ્યકિત ઈશ્વરનો જવાબદાર છે, જયારે ઈશ્વરે તેમને બોલાવ્યા ત્યારે તેઓ જે પરિસ્થિતિમાં હોય તેમાં જ રહે.</p>"
+  },
+  {
+    "content_id": "10046007025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:25",
+    "media_type": "Text",
+    "index_reference": "46007025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;હવે કુંવારીઓ વિશે: પ્રભુ તરફથી મને કોઈ આજ્ઞા મળી નથી, પણ પ્રભુની દયાથી વિશ્વાસપાત્ર વ્યકિત તરીકે હું મારો અભિપ્રાય આપું છું.</p>"
+  },
+  {
+    "content_id": "10046007026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:26",
+    "media_type": "Text",
+    "index_reference": "46007026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;હાલનાં સંકટને કારણે, મને લાગે છે કે, માણસ જેવો છે તેવો જ રહે તે સારું છે.</p>"
+  },
+  {
+    "content_id": "10046007027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:27",
+    "media_type": "Text",
+    "index_reference": "46007027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;શું પત્નિ સાથે બંધાયેલો છે? તો તું તેનાથી છુટો થવાની ઇચ્છા ન રાખ. શું તું આવા વચનથી મુકત છે? પત્નિની ઇચ્છા ન રાખ.</p>"
+  },
+  {
+    "content_id": "10046007028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:28",
+    "media_type": "Text",
+    "index_reference": "46007028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;પણ જો તું પરણે, તો તેં પાપ કયુઁ એમ નથી; અને જો કુંવારી પરણે તો તેણે પાપ નથી કયુઁ. પણ જેવો પરણે છે તેઓને જીવનમાં ઘણી મુશ્કેલીનો સામનો કરવો પડશે, પણ હું તમારો બચાવ કરવા ઇચ્છું છું.</p>"
+  },
+  {
+    "content_id": "10046007029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:29",
+    "media_type": "Text",
+    "index_reference": "46007029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;ભાઈઓ અને બહેનો, હું એ કહું છું કે સમય ઓછો છે, માટે જેઓની પાસે પત્નિ છે તેમને પત્નિ ન હોય તેમ રહેવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046007030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:30",
+    "media_type": "Text",
+    "index_reference": "46007030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;જેઓ શોક કરે છે, તેઓ શોક નહી કરનારાં જેવાં થાય; અને જેઓ આનંદ કરનારા, તેઓ આનંદ નહિ કરનારા જેવાં થાય; જેઓ કંઇ ખરીદે છે, તેઓની પાસે કંઇ નહિ રાખનારાં જેવા થાય;</p>"
+  },
+  {
+    "content_id": "10046007031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:31",
+    "media_type": "Text",
+    "index_reference": "46007031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;જેઓ જગતની વસ્તુઓનો ઉપયોગ કરે છે, તેઓ જાણે તેમાં તલ્લિન થઇ ગયેલાં ન થાય, કેમકે આ જગત તેનાં વતઁમાન સમયમાં જતો રહે છે.</p>"
+  },
+  {
+    "content_id": "10046007032",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:32",
+    "media_type": "Text",
+    "index_reference": "46007032",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>32</sup>&nbsp;તમે દરેક રીતે ચિંતાથી મુક્ત રહો એવી મારી ઇચ્છા છે. અપરિણીત પુરુષ પ્રભુનાં કાર્યની ચિંતા કરે છે, તે પ્રભુને કેવી રીતે પ્રસન્ન કરવો;</p>"
+  },
+  {
+    "content_id": "10046007033",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:33",
+    "media_type": "Text",
+    "index_reference": "46007033",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>33</sup>&nbsp;પરંતુ, પરણીત પુરુષ દુનિયાદારીની ચિંતા કરે છે, તે પોતાની ને કેવી રીતે પ્રસન્ન કરી શકે.</p>"
+  },
+  {
+    "content_id": "10046007034",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:34",
+    "media_type": "Text",
+    "index_reference": "46007034",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>34</sup>&nbsp;અને તેના હિતો વહેંચાયેલા છે, અપરિણીત સ્ત્રી અને કુંવારી પ્રભુના કાયઁની ચિંતા કરે છે, તેનો ધ્યેય શરીર અને આત્મા બંનેને સમઁપિત રહેવાનો છે, પરંતુ પરણિત સ્ત્રી દુનિયાદારીની ચિંતા કરે છે, પોતાના પતિને કેવી રીતે પ્રસન્ન કરી શકે.</p>"
+  },
+  {
+    "content_id": "10046007035",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:35",
+    "media_type": "Text",
+    "index_reference": "46007035",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>35</sup>&nbsp;હું આ તમારા પોતાના ભલા માટે કહું છું, તમને રોકવા માટે નહિ, પણ તમે પ્રભુની ભકિતમાં યોગ્ય રીતે ચાલો માટે કહું છું.</p>"
+  },
+  {
+    "content_id": "10046007036",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:36",
+    "media_type": "Text",
+    "index_reference": "46007036",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>36</sup>&nbsp;જો કોઇને ચિંતા હોય કે તે પોતાની સગાઈ કરેલી કુંવારી સાથે અયોગ્ય રીતે વતેઁ છે અને જો તેની ઇચ્છાઓ પ્રબળ હોય તો તેણે પરણવું જોઈએ, તે પોતાની ઇચ્છા પ્રમાણે કરે. તે પાપ કરતો નથી, તેમણે પરણવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046007037",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:37",
+    "media_type": "Text",
+    "index_reference": "46007037",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>37</sup>&nbsp;પરંતુ કોઈ માણસ અપરિણીત રહેવાનો મક્કમ નિર્ણય કરે, કે જે દબાણમાં નહિ પણ પોતાની ઇચ્છા પર કાબુ ધરાવે છે, અને જે મનમાં કુંવારી સાથે ન પરણવાનો નિણઁય લીધો છે, તો તે માણસ પણ સારું કરે છે.</p>"
+  },
+  {
+    "content_id": "10046007038",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:38",
+    "media_type": "Text",
+    "index_reference": "46007038",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>38</sup>&nbsp;તેથી જે કોઇ કુંવારીને પરણે છે તે સારું કરે છે, પણ જે પરણતો નથી તે વધારે સારું કરે છે.</p>"
+  },
+  {
+    "content_id": "10046007039",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:39",
+    "media_type": "Text",
+    "index_reference": "46007039",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>39</sup>&nbsp;પતિ જીવે ત્યાં સુધી પત્ની તેની સાથે બંધાયેલી છે; પણ જો તેનો પતિ મરણ પામે તો પછી તે ફરીથી પરણી શકે છે, પણ તે કેવળ પ્રભુનો હોવો જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046007040",
+    "version": "1.0.2",
+    "title": "1 Corinthians 7:40",
+    "media_type": "Text",
+    "index_reference": "46007040",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>40</sup>&nbsp;પરંતુ મારો અભિપ્રાય એવો છે કે જો તે જેવી છે તેવીજ રહે તો તે વધું ખુશ રહેશે, અને મને પણ ઇશ્વરનો આત્મા છે એમ હું માનું છું.</p>"
+  },
+  {
+    "content_id": "10046008001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:1",
+    "media_type": "Text",
+    "index_reference": "46008001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;હવે મૂર્તિઓને ધરાવેલ ખોરાક વિશે છે: આપણે જાણીએ છીએ કે “આપણા સવઁમાં જ્ઞાન છે” પણ જ્ઞાન ગવઁ ધરાવે છે જયારે પ્રેમ ઉન્નતિ કરે છે.</p>"
+  },
+  {
+    "content_id": "10046008002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:2",
+    "media_type": "Text",
+    "index_reference": "46008002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;જો કોઈ એમ માને કે તે કંઈક જાણે છે, તે હજું સુધી જેવું જાણવું જોઈએ તેવું જાણતો નથી.</p>"
+  },
+  {
+    "content_id": "10046008003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:3",
+    "media_type": "Text",
+    "index_reference": "46008003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;પરંતુ, જે કોઇ ઈશ્વર પર પ્રેમ રાખે છે તેને ઈશ્વર ઓળખે છે.</p>"
+  },
+  {
+    "content_id": "10046008004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:4",
+    "media_type": "Text",
+    "index_reference": "46008004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;તો હવે, મૂતિઁઓને અપઁણ કરેલાં ખોરાક વિશેઃ આપણે જાણીએ છીએ કે “મૂતિઁ જગતમાં કંઇજ નથી અને એક વિના બીજો કોઇ ઈશ્વર નથી.”</p>"
+  },
+  {
+    "content_id": "10046008005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:5",
+    "media_type": "Text",
+    "index_reference": "46008005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;કેમકે આકાશમાં કે પૃથ્વી પર કહેવાતાં અનેક ઈશ્વર છે. (અને એવા તો ઘણા ઇશ્વરો અને ઘણા પ્રભુઓ છે),</p>"
+  },
+  {
+    "content_id": "10046008006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:6",
+    "media_type": "Text",
+    "index_reference": "46008006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;તોપણ આપણે જાણીએ છીએ કે આપણે તો એક જ ઈશ્વર છે, એટલે પિતા, જેમનાથી બધી વસ્તુંઓ આવી અને જેમનાં માટે આપણે જીવીએ છીએ; અને પ્રભુ પણ એક જ છે, ઈસુ મસીહ જેનાથી બધી વસ્તુ આવી અને આપણે જીવીએ છીએ.</p>"
+  },
+  {
+    "content_id": "10046008007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:7",
+    "media_type": "Text",
+    "index_reference": "46008007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;પણ બધાંની પાસે આ જ્ઞાન નથી. કેટલાંક લોકો હજું પણ મૂતિઁઓ પ્રત્યે એટલા ટેવાયેલા છે કે જયારે તેઓ નૈવેદ ખાય છે ત્યારે તેઓ ઇશ્વરને અપઁણ કરેલો ખોરાક માને છે, અને તેમનું અંતઃકરણ નબળુ હોવાથી ભ્રષ્ટ થાય છે.</p>"
+  },
+  {
+    "content_id": "10046008008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:8",
+    "media_type": "Text",
+    "index_reference": "46008008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;ખોરાક આપણને ઈશ્વરની નજીક લાવતો નથી; આપણે જો ખાઈએ તો કાંઈ વધારે સારાં થઈ જતા નથી અને ન ખાઈએ તો વધારે ખરાબ થઈ જતા નથી.</p>"
+  },
+  {
+    "content_id": "10046008009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:9",
+    "media_type": "Text",
+    "index_reference": "46008009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;પણ સાવધ રહો, કે તમારા અધિકારોનો ઉપયોગ નબળાં લોકો માટે ઠોકરનું કારણ ન બને.</p>"
+  },
+  {
+    "content_id": "10046008010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:10",
+    "media_type": "Text",
+    "index_reference": "46008010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;કેમકે જો કોઇ નબળુ અંતઃકરણ ધરાવતો માણસ, તેનામાં જ્ઞાન છતાં મૂતિઁના મંદિરમાં ખાતો જુએ, તો શું તેનું અંતઃકરણ મૂતિઁઓનું નૈવેદ ખાવાની હિંમત ન કરે?</p>"
+  },
+  {
+    "content_id": "10046008011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:11",
+    "media_type": "Text",
+    "index_reference": "46008011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;તેથી આ નબળાં ભાઈ કે બહેન જેને માટે મસીહ મરણ પામ્યા તે તમારા જ્ઞાનથી નાશ પામે છે.</p>"
+  },
+  {
+    "content_id": "10046008012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:12",
+    "media_type": "Text",
+    "index_reference": "46008012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;જયારે તમે આ રીતે તેમની વિરુધ્ધ પાપ કરીને તેમના નબળાં અંતઃકરણને ઠોકર ખવડાવો છો, ત્યારે તમે મસીહ વિરુધ્ધ પાપ કરો છો.</p>"
+  },
+  {
+    "content_id": "10046008013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 8:13",
+    "media_type": "Text",
+    "index_reference": "46008013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;તેથી ખોરાકને લીધે મારો ભાઈ કે બહેન પાપમાં પડતા હોય, તો હું ફરીથી માંસ નહિ ખાઉં, જેથી હું તેમને ઠોકર ન ખવડાવું.</p>"
+  },
+  {
+    "content_id": "10046009001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:1",
+    "media_type": "Text",
+    "index_reference": "46009001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;શું હું સ્વતંત્ર નથી? શું હું પ્રેષિત નથી? શું મે પ્રભુને જોયા નથી? અને શું તમે મારી મહેનતનાં ફળરૂપે નથી?</p>"
+  },
+  {
+    "content_id": "10046009002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:2",
+    "media_type": "Text",
+    "index_reference": "46009002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;બીજાઓને માટે હું પ્રેષિતના હોઉં, ચોક્કસ હું તમારે માટે તો છું! કારણ કે તમે પ્રભુમાં મારા પ્રેષિતપણાંની છાપ છો.</p>"
+  },
+  {
+    "content_id": "10046009003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:3",
+    "media_type": "Text",
+    "index_reference": "46009003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;જેઓ મારો ન્યાય કરે છે તેમને મારો આ જવાબ છે.</p>"
+  },
+  {
+    "content_id": "10046009004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:4",
+    "media_type": "Text",
+    "index_reference": "46009004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;શું મને કશું ખાવાનો કે પીવાનો અધિકાર નથી?</p>"
+  },
+  {
+    "content_id": "10046009005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:5",
+    "media_type": "Text",
+    "index_reference": "46009005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;જેમ બીજા પ્રેષિતો અને, પ્રભુના ભાઈઓ અને કેફાની માફક શું અમને કોઈ વિશ્વાસી પત્ની સાથે જવાનો અધિકાર નથી?</p>"
+  },
+  {
+    "content_id": "10046009006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:6",
+    "media_type": "Text",
+    "index_reference": "46009006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;શું માત્ર મારે અને બાર્નાબાસને જ હાથે મહેનત કરીને અમારું ગુજરાન કરવાનું છે?</p>"
+  },
+  {
+    "content_id": "10046009007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:7",
+    "media_type": "Text",
+    "index_reference": "46009007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;લશ્કરમાં કયો સૈનિક પોતાનો ખર્ચ પોતે ઉઠાવે છે? જે દ્રાક્ષાવેલો વાવે છે અને તે શું દ્રાક્ષા ન ખાય? જે ઘેટાંબકરા પાળે તે શું તેનું દૂધ ન પીવે?</p>"
+  },
+  {
+    "content_id": "10046009008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:8",
+    "media_type": "Text",
+    "index_reference": "46009008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;શું હું માત્ર માણસોનાં અધિકારો વિશે કહું છું? શું નિયમશાસ્ત્ર પણ એ જ નથી જણાવતું?</p>"
+  },
+  {
+    "content_id": "10046009009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:9",
+    "media_type": "Text",
+    "index_reference": "46009009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;કેમકે મોશેનાં નિયમશાસ્ત્રમાં લખેલું છે કે: પારે ફરતાં બળદને મોઢે તું શીકી ન બાંધ. શું બળદને અનુલક્ષીને જ ઈશ્વરે આ ફરમાવ્યું છે?</p>"
+  },
+  {
+    "content_id": "10046009010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:10",
+    "media_type": "Text",
+    "index_reference": "46009010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;ખરેખર તો એ આપણા માટે જ કહ્યું છે? હા તે આપણા માટે જ લખેલું છે. જેઓ ખેડે અને મસળે છે તેણે ફળ ખાવાની આશાથી લણવું.</p>"
+  },
+  {
+    "content_id": "10046009011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:11",
+    "media_type": "Text",
+    "index_reference": "46009011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;જો અમે તમારાંમાં આત્મિક બી વાવ્યું છે, એના બદલામાં અમે શરીર ઉપયોગી વસ્તુઓ લણીએ એ શું વધારે પડતું કહેવાય?</p>"
+  },
+  {
+    "content_id": "10046009012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:12",
+    "media_type": "Text",
+    "index_reference": "46009012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;જો બીજાને તમારી પાસેથી બદલો મળે છે તો તેઓના કરતાં શું અમને વધારે ન હોવું જોઈએ? છતાં અમે આ હકનો ઉપયોગ કયોઁ નથી, એને બદલે, મસીહની સુસમાચારનો અટકાવ ન થાય માટે સહન કરીએ છીએ.</p>"
+  },
+  {
+    "content_id": "10046009013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:13",
+    "media_type": "Text",
+    "index_reference": "46009013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;મંદિરમાં સેવા કરનારાઓને મંદિરમાંથી ખોરાક મેળવે છે અને ઈશ્વરની વેદીના સેવકોને વેદી પરનાં અર્પણમાંથી હિસ્સો મળે છે એ શું તમે નથી જાણતા?</p>"
+  },
+  {
+    "content_id": "10046009014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:14",
+    "media_type": "Text",
+    "index_reference": "46009014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;તે જ પ્રમાણે પ્રભુએ આજ્ઞા આપી છે કે જેઓ સુસમાચારનો પ્રચાર કરે છે તેઓએ સુસમાચારમાંથી ભરણપોષણ કરવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046009015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:15",
+    "media_type": "Text",
+    "index_reference": "46009015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;પણ મેં આમાંથી કોઈ પણ અધિકારનો ઉપયોગ કયોઁ નથી. અને હું એ આશાથી નથી લખતો કે તમે મારા માટે આવા કામ કરો, કેમકે કોઈ મને આ અભિમાનથી વંચિત રાખે તેના કરતાં હું મરવાનું પસંદ કરીશ,</p>"
+  },
+  {
+    "content_id": "10046009016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:16",
+    "media_type": "Text",
+    "index_reference": "46009016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;કેમકે જયારે હું સુસમાચાર પ્રચાર કરું છું, ત્યારે હું અભિમાન કરી શકતો નથી, કેમકે એમ કરવું મારી ફરજ છે, જો હું સુસમાચાર પ્રગટ ન કરું તો મને અફસોસ છે.</p>"
+  },
+  {
+    "content_id": "10046009017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:17",
+    "media_type": "Text",
+    "index_reference": "46009017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;જો હું રાજાખુશીથી કરું, તો મને બદલો મળે છે; પરંતુ જો રાજીખુશીથી નહિ, તો એ મને કારભાર સોંપવામાં આવ્યો છે.</p>"
+  },
+  {
+    "content_id": "10046009018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:18",
+    "media_type": "Text",
+    "index_reference": "46009018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;તો પછી મારો બદલો શું છે? ફકત આ: એટલું જ કે હું મફતમાં સુસમાચાર પ્રગટ કરું, અને સુસમાચાર પ્રગટ કરવાનો મારો જે હક છે તેનો હું પુરેપુરો લાભ ન લઉં.</p>"
+  },
+  {
+    "content_id": "10046009019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:19",
+    "media_type": "Text",
+    "index_reference": "46009019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;જો કે હું સ્વતંત્ર છું, અને કોઇનો નથી, છતાં હું મારી જાતે સવઁનો ગુલામ થયો જેથી શકય તેટલાં લોકોને જીતી શકું.</p>"
+  },
+  {
+    "content_id": "10046009020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:20",
+    "media_type": "Text",
+    "index_reference": "46009020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;યહૂદીઓને જીતાય માટે હું યહૂદીઓની સાથે યહૂદીઓ જેવો થયો છું. વળી હું પોતે નિયમને આધીન નહિ હોવા છતાં (નિયમશાસ્ત્રને આધીન રહેનારની સાથે હું તેઓના જેવો થયો છું.) જેથી નિયમશાસ્ત્રને આધીન લોકોને જીતી શકું.</p>"
+  },
+  {
+    "content_id": "10046009021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:21",
+    "media_type": "Text",
+    "index_reference": "46009021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;નિયમરહિતોની સાથે હું નિયમરહીત બન્યો (જો કે હું ઇશ્વરના નિયમથી મુકત નથી, પણ મસીહના નિયમને આધીન છું), જેથી જેમની પાસે નિયમ નથી તેમને હું જીતી શકું.</p>"
+  },
+  {
+    "content_id": "10046009022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:22",
+    "media_type": "Text",
+    "index_reference": "46009022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;નિર્બળોને જીતવા માટે હું નિબઁળ બન્યો, બધા લોકો માટે બધું જ બન્યો, જેથી શકય હોય તે રીતે હું કેટલાકને બચાવી શકું.</p>"
+  },
+  {
+    "content_id": "10046009023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:23",
+    "media_type": "Text",
+    "index_reference": "46009023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;હું આ બધું સુસમાચારને ખાતર કરું છું જેથી હું તેના આશિષમાં સહભાગી થઈ શકું.</p>"
+  },
+  {
+    "content_id": "10046009024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:24",
+    "media_type": "Text",
+    "index_reference": "46009024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;હરીફાઈમાં બધા હરીફો દોડે છે પણ પ્રથમ ઈનામ તો માત્ર એક જ જણને મળે છે તમે એવી રીતે દોડો કે તે ઈનામ તમને મળે.</p>"
+  },
+  {
+    "content_id": "10046009025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:25",
+    "media_type": "Text",
+    "index_reference": "46009025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;હરીફાઈમાં ભાગ લેનાર પ્રત્યેક ખેલાડી કડક શિસ્તનું પાલન કરે છે, વિનાશી ઈનામ મેળવવાં માટે તેઓ આ સર્વ કઠીનતાઓમાંથી પસાર થાય છે. પણ આપણે તો અવિનાશી સ્વર્ગીય ઈનામને માટે આમ કરીએ છીએ.</p>"
+  },
+  {
+    "content_id": "10046009026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:26",
+    "media_type": "Text",
+    "index_reference": "46009026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;તેથી તે ધ્યેયને લક્ષમાં રાખીને હું નિશાન તરફ દોડી રહ્યો છું. હું કેવળ હવામાં મુક્કાબાજી કરતો નથી.</p>"
+  },
+  {
+    "content_id": "10046009027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 9:27",
+    "media_type": "Text",
+    "index_reference": "46009027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;ના, હું મારા શરીરનું દમન કરું છું, તથા તેને વશ રાખું છું: રખેને બીજાને સુસમાચાર પ્રગટ કયાઁ છતાં કદાચ હું પોતે ઇનામને માટે નાપસંદ થાઊ.</p>"
+  },
+  {
+    "content_id": "10046010001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:1",
+    "media_type": "Text",
+    "index_reference": "46010001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;કેમકે ભાઈઓને બહેનો હું નથી ચાહતો કે તમે આ બાબત વિશે અજાણ્યા રહો, આપણા પૂર્વજોને મેઘસ્તંભની છાયા નીચે તેઓને સમુદ્રમાં થઈને પાર ઉતાર્યા.</p>"
+  },
+  {
+    "content_id": "10046010002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:2",
+    "media_type": "Text",
+    "index_reference": "46010002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;અને તેઓ મોશેને અનુસરતા વાદળમાં તથા સમુદ્રમાં બાપ્તિસ્મા પામ્યા.</p>"
+  },
+  {
+    "content_id": "10046010003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:3",
+    "media_type": "Text",
+    "index_reference": "46010003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;તેઓ સર્વએ એક જ આત્મિક ખોરાક ખાધો.</p>"
+  },
+  {
+    "content_id": "10046010004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:4",
+    "media_type": "Text",
+    "index_reference": "46010004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;વળી તે સર્વએ આત્મિક પાણી પીધું, કેમકે તેઓએ સાથે આવનાર આત્મિક ખડકમાંથી પીધું, અને તે ખડક તો મસીહ હતા.</p>"
+  },
+  {
+    "content_id": "10046010005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:5",
+    "media_type": "Text",
+    "index_reference": "46010005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;આમ છતાં તેઓમાંના ઘણાં પર ઈશ્વર પ્રસન્ન ન હતા, તેથી તેઓના શરીર અરણ્યમાં જ નાશ પામ્યા.</p>"
+  },
+  {
+    "content_id": "10046010006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:6",
+    "media_type": "Text",
+    "index_reference": "46010006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;આ પરથી આપણને દાખલો મળે છે કે, તેઓની જેમ આપણે ભૂંડી બાબતોની ઇચ્છા રાખીએ નહિ.</p>"
+  },
+  {
+    "content_id": "10046010007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:7",
+    "media_type": "Text",
+    "index_reference": "46010007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;કે મૂર્તિપૂજક ન થઈએ, જેમ તેમાનાં ઘણાં હતા તેમ, જેમ શાસ્ત્રમાં લખેલું છે: તેઓ ખાવાંપીવાં બેઠા અને ઊઠીને નાચગાન કરવા લાગ્યા.</p>"
+  },
+  {
+    "content_id": "10046010008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:8",
+    "media_type": "Text",
+    "index_reference": "46010008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;જેમ તેઓમાંના કેટલાકે વ્યભિચાર કર્યો, અને એક જ દિવસમાં ત્રેવીસ હજાર માણસો માર્યા ગયા. તેમ આપણે ન કરીએ.</p>"
+  },
+  {
+    "content_id": "10046010009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:9",
+    "media_type": "Text",
+    "index_reference": "46010009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;આપણે મસીહની કસોટી ન કરીએ, જેમ તેઓમાનાં કેટલાએકે કયુઁ, અને તેઓ સર્પદંશથી માર્યા ગયા.</p>"
+  },
+  {
+    "content_id": "10046010010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:10",
+    "media_type": "Text",
+    "index_reference": "46010010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;અને તેઓમાંના કેટલાકે કચકચ કરી, અને સંહારક દૂત દ્રારા તેઓનો નાશ કરવામાં આવ્યો, તેમ તમે કચકચ ન કરો.</p>"
+  },
+  {
+    "content_id": "10046010011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:11",
+    "media_type": "Text",
+    "index_reference": "46010011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;આપણે દાખલો લઈએ માટે તેઓને આ થયું, અને જેઓના પર યુગોનો અંત આવી લાગ્યો છે તેવી ચેતવણી આપણને મળે માટે તે શાસ્ત્રમાં લખવામાં આવ્યું.</p>"
+  },
+  {
+    "content_id": "10046010012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:12",
+    "media_type": "Text",
+    "index_reference": "46010012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;માટે જે કોઇ પોતાને સ્થિર ઊભેલો ધારે છે, તે પોતે ન પડે માટે સાવચેત રહે.</p>"
+  },
+  {
+    "content_id": "10046010013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:13",
+    "media_type": "Text",
+    "index_reference": "46010013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;માણસ સહન ન કરી શકે એવું કંઇ પરીક્ષણ તમાંરા પર આવવાં દેશે નહિ; અને ઈશ્વર વિશ્વાસુ છે; તમે તે સહન કરી શકો, માટે પરીક્ષણ સાથે છૂટકાનો માગઁ પણ રાખશે.</p>"
+  },
+  {
+    "content_id": "10046010014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:14",
+    "media_type": "Text",
+    "index_reference": "46010014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;તેથી મારા વહાલાં મિત્રો, મૂર્તિપૂજાથી દૂર રહો.</p>"
+  },
+  {
+    "content_id": "10046010015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:15",
+    "media_type": "Text",
+    "index_reference": "46010015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;હું તમને ડાહ્યા સમજીને વાત કરું છું; હું શું કહું છું તેનો તમે પોતે જ ન્યાય કરો કે</p>"
+  },
+  {
+    "content_id": "10046010016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:16",
+    "media_type": "Text",
+    "index_reference": "46010016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;જે પ્યાલા માટે આપણે આભારસ્તુતિ કરીએ છે, તે શું મસીહના રકતના સહભાગી નથી? અને આપણે જે રોટલી ભાંગીએ છીએ, તેથી શું આપણે મસીહના શરીરનાં સહભાગી થતા નથી?</p>"
+  },
+  {
+    "content_id": "10046010017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:17",
+    "media_type": "Text",
+    "index_reference": "46010017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;કેમકે એક જ રોટલી છે, આપણે ઘણાં હોવા છતાં, એક શરીર છીએ, કેમકે આપણે સર્વ એક જ રોટલીનાં ભાગીદાર છીએ.</p>"
+  },
+  {
+    "content_id": "10046010018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:18",
+    "media_type": "Text",
+    "index_reference": "46010018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;ઇઝરાયેલી લોકોનો વિચાર કરો: જે લોકો બલિદાન ખાય છે તેઓ શું વેદીના સહભાગી નથી.</p>"
+  },
+  {
+    "content_id": "10046010019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:19",
+    "media_type": "Text",
+    "index_reference": "46010019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;તો હું શું કહું છું? મૂર્તિનું નૈવેદ કંઈ છે, અથવા મૂર્તિ કંઇ છે?</p>"
+  },
+  {
+    "content_id": "10046010020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:20",
+    "media_type": "Text",
+    "index_reference": "46010020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;ના, પણ મૂતિઁપૂજકના બલિદાન ઇશ્વરને નહિ, પણ ભૂતપિશાચોને આપે છે, અને હું નથી ઇચ્છતો કે તમે ભૂતપિશાચોના ભાગીદાર બનો.</p>"
+  },
+  {
+    "content_id": "10046010021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:21",
+    "media_type": "Text",
+    "index_reference": "46010021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;તમે પ્રભુનો પ્યાલો અને ભૂતપિશાચોનો પ્યાલો પી શક્તા નથી; તેમજ તમે પ્રભુની મેજની સાથે અને ભૂતપિશાચોની મેજનાં ભાગીદાર થઇ શક્તા નથી.</p>"
+  },
+  {
+    "content_id": "10046010022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:22",
+    "media_type": "Text",
+    "index_reference": "46010022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;શું આપણે પ્રભુને ચીડવીએ છીએ? શું આપણે તેમના કરતાં બળવાન છીએ?</p>"
+  },
+  {
+    "content_id": "10046010023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:23",
+    "media_type": "Text",
+    "index_reference": "46010023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;તમે કહો છો કે, “મને કંઈ પણ કરવાનો અધિકાર છે,” પણ બધું ફાયદાકારક નથી. “મને કંઈ પણ કરવાનો અધિકાર છે,” પણ બધું રચનાત્મક નથી.</p>"
+  },
+  {
+    "content_id": "10046010024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:24",
+    "media_type": "Text",
+    "index_reference": "46010024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;કોઈએ માત્ર પોતાનું જ હિત નહિ, પણ બીજાઓનું હિત જોવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046010025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:25",
+    "media_type": "Text",
+    "index_reference": "46010025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;બજારમાં જે માંસ વેચાય છે, તે પ્રેરકબુધ્ધિની ખાતર કાંઈ પણ પ્રશ્ન પૂંછયા વિના ખાઓ.</p>"
+  },
+  {
+    "content_id": "10046010026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:26",
+    "media_type": "Text",
+    "index_reference": "46010026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;કારણ કે પૃથ્વી તથા તેમાંનું સર્વસ્વ પ્રભુનું છે.</p>"
+  },
+  {
+    "content_id": "10046010027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:27",
+    "media_type": "Text",
+    "index_reference": "46010027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;જો કોઈ અવિશ્વાસી વ્યકિત તમને ભોજન માટે નિમંત્રણ આપે અને તમે જવા ઇચ્છા હોય તો, જાઓ અને તમારી આગળ જે કાંઈ પીરસવાંમાં આવે તે પ્રેરકબુધ્ધિને ખાતર કંઇ પણ પ્રશ્ર પૂંછયા વગર ખાઓ</p>"
+  },
+  {
+    "content_id": "10046010028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:28",
+    "media_type": "Text",
+    "index_reference": "46010028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;પણ જો કોઈ તમને કહે કે, “એ તો મૂર્તિઓનું નૈવેદ છે.” તો તમને જણાવનાર વ્યકિતની ખાતર તથા પ્રેરકબુધ્ધિની ખાતર તે ન ખાઓ.</p>"
+  },
+  {
+    "content_id": "10046010029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:29",
+    "media_type": "Text",
+    "index_reference": "46010029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;હું જે પ્રેરકબુધ્ધિ કહું છું, તે તમારી નહિ, પણ બીજાની. કેમકે બીજાની પ્રેરકબુધ્ધિથી મારી સ્વતંત્રતાનો ન્યાય કેમ થાય છે?</p>"
+  },
+  {
+    "content_id": "10046010030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:30",
+    "media_type": "Text",
+    "index_reference": "46010030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;જો હું કોઈ ખોરાક માટે ઈશ્વરનો આભાર માનીને તે ખાઉં તો જે ખોરાક માટે મેં આભાર માન્યો તે અંગે મારી ટીકા શા માટે કરવામાં આવે?</p>"
+  },
+  {
+    "content_id": "10046010031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:31",
+    "media_type": "Text",
+    "index_reference": "46010031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;તેથી, તમે ખાઓ કે પીઓ કે, જે કાંઈ કરો, તે બધું ઈશ્વરના મહિમાને માટે કરો.</p>"
+  },
+  {
+    "content_id": "10046010032",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:32",
+    "media_type": "Text",
+    "index_reference": "46010032",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>32</sup>&nbsp;તમે યહૂદીઓને ગ્રીકોને, કે ઈશ્વરની મંડળીને ઠોકર ખાવાનાં કારણરૂપ બનશો નહિ.</p>"
+  },
+  {
+    "content_id": "10046010033",
+    "version": "1.0.2",
+    "title": "1 Corinthians 10:33",
+    "media_type": "Text",
+    "index_reference": "46010033",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>33</sup>&nbsp;જેમ હું દરેક રીતે બધાને ખુશ રાખવા પ્રયત્ન કરું છું, કારણ કે હું મારું પોતાનું હિત નહિ, પણ ઘણાં લોકોનું હિત જોઉં છું જેથી તેઓ તારણ પામે.</p>"
+  },
+  {
+    "content_id": "10046011001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:1",
+    "media_type": "Text",
+    "index_reference": "46011001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;જેમ હું મસીહને અનુસરુ છું તેમ તમે મને અનુસરો.</p>"
+  },
+  {
+    "content_id": "10046011002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:2",
+    "media_type": "Text",
+    "index_reference": "46011002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;મેં જે શિક્ષણ આપ્યું છે તે તમે યાદ રાખો છો અને તે પ્રમાણે ચાલો છો તેથી હું તમારાં વખાણ કરું છું.</p>"
+  },
+  {
+    "content_id": "10046011003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:3",
+    "media_type": "Text",
+    "index_reference": "46011003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;પણ એક બાબત વિશે હું તમને જણાવવાં માગું છું કે દરેક માણસનું શિર મસીહ છે, અને સ્ત્રીનું શિર પુરુષ છે, અને મસીહનું શિર ઈશ્વર છે.</p>"
+  },
+  {
+    "content_id": "10046011004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:4",
+    "media_type": "Text",
+    "index_reference": "46011004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;તેથી પ્રાર્થના કે પ્રબોધ કરતાં જો કોઈ પુરુષ પોતાનું માથું ઢાંકેલું રાખે તો તે પોતાના શિરનું અપમાન કરે છે.</p>"
+  },
+  {
+    "content_id": "10046011005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:5",
+    "media_type": "Text",
+    "index_reference": "46011005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;અને જો કોઈ સ્ત્રી પોતાનું માથું ઢાંક્યા સિવાય પ્રાર્થના કે પ્રબોધ કરે તો તે તેના શિરનું અપમાન કરે છે, તેમ કરવું તે મૂંડેલી હોવા બરાબર છે.</p>"
+  },
+  {
+    "content_id": "10046011006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:6",
+    "media_type": "Text",
+    "index_reference": "46011006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;જો કોઈ સ્ત્રી માથું ઢાંકવાની ના પાડતી હોય તો તેણે પોતાના માથાના વાળ કપાવી નાખવા જોઈએ; અને જો તેને વાળ કપાવી નાખવાનું કે મૂંડાવાનું શરમભરેલું લાગતું હોય, તો પછી તેણે માથું ઢાંકવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046011007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:7",
+    "media_type": "Text",
+    "index_reference": "46011007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;પુરુષે માથું ઢાંકવું જોઈએ નહિ કેમકે તે ઇશ્વરનો મહિમા છે; પરંતુ સ્ત્રીએ પુરુષનો મહિમા છે.</p>"
+  },
+  {
+    "content_id": "10046011008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:8",
+    "media_type": "Text",
+    "index_reference": "46011008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;કેમકે પુરુષ સ્ત્રીથી ઉત્પન્ન થયો નથી. પણ સ્ત્રી પુરુષમાંથી ઉત્પન્ન થઈ.</p>"
+  },
+  {
+    "content_id": "10046011009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:9",
+    "media_type": "Text",
+    "index_reference": "46011009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;પુરુષને સ્ત્રી માટે ઉત્પન્ન કરવામાં આવ્યો ન હતો, પરંતુ સ્ત્રીને પુરુષ માટે.</p>"
+  },
+  {
+    "content_id": "10046011010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:10",
+    "media_type": "Text",
+    "index_reference": "46011010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;તેથી દૂતોને કારણે પોતાની આધીનતા દર્શાવવા માટે સ્ત્રીઓએ પોતાનું માથું ઢાંકવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046011011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:11",
+    "media_type": "Text",
+    "index_reference": "46011011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;તોપણ પ્રભુમાં સ્ત્રી પુરુષ વગર નથી, તેમજ પુરુષ પણ સ્ત્રી વગર નથી.</p>"
+  },
+  {
+    "content_id": "10046011012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:12",
+    "media_type": "Text",
+    "index_reference": "46011012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;કેમકે જેમ સ્ત્રી પુરુષમાંથી ઉત્પન્ન થઈ, તેમ પુરુષ સ્ત્રીથી જન્મેલાં છે. પણ બધા ઈશ્વરમાંથી ઉત્પન્ન થયાં છે.</p>"
+  },
+  {
+    "content_id": "10046011013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:13",
+    "media_type": "Text",
+    "index_reference": "46011013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;સ્ત્રી માથે ઓઢયા વગર ઈશ્વરની પ્રાથઁના કરે એ શું તેને શોભે? તે વાતનો તમે પોતે નિણઁય કરો.</p>"
+  },
+  {
+    "content_id": "10046011014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:14",
+    "media_type": "Text",
+    "index_reference": "46011014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;શું કુદરત પોતે આપણને શીખવતી નથી કે સ્ત્રીએ પોતાનું માથું ઢાંકવું જોઈએ? કેમકે લાંબા વાળ પુરુષોને માટે શોભારૂપ નથી.</p>"
+  },
+  {
+    "content_id": "10046011015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:15",
+    "media_type": "Text",
+    "index_reference": "46011015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;પણ જો સ્ત્રીને લાંબા વાળ હોય તો તે તેની શોભારૂપ છે. કેમકે તેના વાળ આચ્છાદાનને સારું તેને આપેલા છે</p>"
+  },
+  {
+    "content_id": "10046011016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:16",
+    "media_type": "Text",
+    "index_reference": "46011016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;આ વિશે કોઈને કોઇ દલીલ હોય તો, આપણામાં તથા ઈશ્વરની મંડળીમાં પણ એવો રિવાજ નથી.</p>"
+  },
+  {
+    "content_id": "10046011017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:17",
+    "media_type": "Text",
+    "index_reference": "46011017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;આટલું કહીને હું તમારા વખાણ કરતો નથી, કેમકે તમારું એકઠાં મળવું સુધારા કરતા નુકશાનકારક છે.</p>"
+  },
+  {
+    "content_id": "10046011018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:18",
+    "media_type": "Text",
+    "index_reference": "46011018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;પ્રથમ તો એ છે કે, જ્યારે તમે મંડળીમાં એકઠા થાઓ છો ત્યારે તમારામાં ફાટફૂટ હોય છે એવું મારા સાંભળવામાં આવે છે; અને એ થોડે ઘણે અંશે ખરું છે એમ પણ હું માનું છું.</p>"
+  },
+  {
+    "content_id": "10046011019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:19",
+    "media_type": "Text",
+    "index_reference": "46011019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;જેઓ ઇશ્વરનાં પસંદ કરેલાં છે તેઓ પ્રત્યક્ષ માલૂમ પડે માટે તમારામાં મતભેદ પડવાની જરૂર છે.</p>"
+  },
+  {
+    "content_id": "10046011020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:20",
+    "media_type": "Text",
+    "index_reference": "46011020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;તેથી જ્યારે તમે એકઠા થાઓ છો, ત્યારે પ્રભુનું ભોજન તમે ખાતા નથી.</p>"
+  },
+  {
+    "content_id": "10046011021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:21",
+    "media_type": "Text",
+    "index_reference": "46011021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;પણ જ્યારે તમે ખાઓ છો ત્યારે તમારું પોતાનું ભોજન આગળથી કરો છો, પરીણામે એક ભૂખ્યો રહે છે અને બીજો પીને મસ્ત થાય છે.</p>"
+  },
+  {
+    "content_id": "10046011022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:22",
+    "media_type": "Text",
+    "index_reference": "46011022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;શું તમારે માટે ખાવાપીવા માટે ઘર નથી? અથવા જેમની પાસે કંઈ નથી તેઓનું અપમાન કરીને તમે ઈશ્વરની મંડળીને ધિક્કારો છો? હું તમને શું કહું? શું હું તમારા વખાણ કરું? ના! ખરેખર આ વાતમાં નહિ!</p>"
+  },
+  {
+    "content_id": "10046011023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:23",
+    "media_type": "Text",
+    "index_reference": "46011023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;કેમકે પ્રભુ તરફથી મને જે મળ્યું તે મેં તમને પણ સોંપી દીધું: જે રાત્રે પ્રભુ ઈસુને પરસ્વાધીન કરવામાં આવ્યા તે રાત્રે તેમણે રોટલી લીધી,</p>"
+  },
+  {
+    "content_id": "10046011024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:24",
+    "media_type": "Text",
+    "index_reference": "46011024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;અને જ્યારે તેમણે આભાર માન્યો. ત્યારે તેમણે ભાંગીને કહ્યું, “આ મારું શરીર છે જે તમારે માટે છે. મારી યાદગીરીને માટે આ કરો.”</p>"
+  },
+  {
+    "content_id": "10046011025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:25",
+    "media_type": "Text",
+    "index_reference": "46011025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;એ જ રીતે, ભોજન કર્યા પછી તેમણે પ્યાલો લીધો અને કહ્યું, “આ પ્યાલો મારા રક્તમાનો નવો કરાર છે. જેટલી વાર તમે પીઓ છો, તેટલી વાર મારી યાદગીરીને સારું તે કરો.”</p>"
+  },
+  {
+    "content_id": "10046011026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:26",
+    "media_type": "Text",
+    "index_reference": "46011026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;કારણ કે જયારે તમે આ રોટલી ખાઓ છો ત્યારે અને આ પ્યાલામાંથી પીઓ છો ત્યારે તમે પ્રભુના આવતા સુધી તેમનું મરણ પ્રગટ કરો છો.</p>"
+  },
+  {
+    "content_id": "10046011027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:27",
+    "media_type": "Text",
+    "index_reference": "46011027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;તેથી જો કોઈ અયોગ્ય રીતે રોટલી ખાય અને આ પ્યાલામાંથી પીએ તો તે પ્રભુના શરીર અને લોહીની વિરુધ્ધ પાપ કરે છે.</p>"
+  },
+  {
+    "content_id": "10046011028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:28",
+    "media_type": "Text",
+    "index_reference": "46011028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;માટે આ રોટલી ખાતાં પહેલાં અને આ પ્યાલામાંથી પીતાં પહેલાં દરેકે પોતાની પરીક્ષા કરવી.</p>"
+  },
+  {
+    "content_id": "10046011029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:29",
+    "media_type": "Text",
+    "index_reference": "46011029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;જો કોઈ મસીહના શરીરનો મર્મ સમજ્યાં વગર રોટલી ખાય છે અને પ્યાલામાંથી પીએ છે તો તે ખાઘાથી તથા પીધાથી પોતાને શિક્ષા પાત્ર ઠરાવે છે.</p>"
+  },
+  {
+    "content_id": "10046011030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:30",
+    "media_type": "Text",
+    "index_reference": "46011030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;આને લીધે જ તમારાંમાંના ઘણાં નબળાં અને બીમાર છે અને કેટલાક તો ઊંઘી ગયા છે.</p>"
+  },
+  {
+    "content_id": "10046011031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:31",
+    "media_type": "Text",
+    "index_reference": "46011031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;પહેલાં તમે કાળજીપૂર્વક પોતાની પરીક્ષા કરો તો આપણો ન્યાય કરવામાં નહિ આવે.</p>"
+  },
+  {
+    "content_id": "10046011032",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:32",
+    "media_type": "Text",
+    "index_reference": "46011032",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>32</sup>&nbsp;પણ જ્યારે આ રીતે પ્રભુથી આપણો ન્યાય કરવામાં આવે છે ત્યારે જગતની સાથે આપણને શિક્ષા ન થાય માટે આપણને શિખવવામાં આવ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046011033",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:33",
+    "media_type": "Text",
+    "index_reference": "46011033",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>33</sup>&nbsp;તેથી, ભાઈઓ અને બહેનો, જયારે તમે ખાવા એકઠા મળો ત્યારે બધા સાથે ખાઓ.</p>"
+  },
+  {
+    "content_id": "10046011034",
+    "version": "1.0.2",
+    "title": "1 Corinthians 11:34",
+    "media_type": "Text",
+    "index_reference": "46011034",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>34</sup>&nbsp;જો કોઈને ભૂખ લાગી હોય તો તેણે ઘરે ખાઈ લેવું, જેથી તમે એકઠા મળો ત્યારે કોઈનો ન્યાય ન થાય. અને જ્યારે હું આવીશ ત્યારે યથાસ્થિત કરીશ.</p>"
+  },
+  {
+    "content_id": "10046012001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:1",
+    "media_type": "Text",
+    "index_reference": "46012001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;હવે ભાઈઓ અને બહેનો, પવિત્ર આત્માના કૃપાદાનો વિશે, તે વિશે તમે અજાણ રહો એવી મારી ઇચ્છા નથી.</p>"
+  },
+  {
+    "content_id": "10046012002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:2",
+    "media_type": "Text",
+    "index_reference": "46012002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;તમે જાણો છો કે જયારે તમે મૂર્તિપૂજક હતા, ત્યારે કોઇક પ્રકારે તેમનાંથી પ્રભાવિત થઇને મૂંગી મૂતિઁઓની પાછળ ફર્યા કરતા હતા.</p>"
+  },
+  {
+    "content_id": "10046012003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:3",
+    "media_type": "Text",
+    "index_reference": "46012003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;તેથી હું તમને જણાવું છું કે ઈશ્વરના આત્માથી બોલનાર “ઈસુને શાપ પાત્ર કહેતો નથી” અને પવિત્ર આત્માની પ્રેરણા વિના, “ઈસુ પ્રભુ છે” એમ કોઈ માણસ કહી શક્તું નથી.</p>"
+  },
+  {
+    "content_id": "10046012004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:4",
+    "media_type": "Text",
+    "index_reference": "46012004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;ઘણાં પ્રકારનાં કૃપાદાનો છે, પણ સર્વને વહેચી આપનાર તે પવિત્ર આત્મા છે.</p>"
+  },
+  {
+    "content_id": "10046012005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:5",
+    "media_type": "Text",
+    "index_reference": "46012005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;વિવિધ પ્રકારની સેવા છે પણ પ્રભુ તો એક જ છે.</p>"
+  },
+  {
+    "content_id": "10046012006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:6",
+    "media_type": "Text",
+    "index_reference": "46012006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;કાર્ય અનેક પ્રકારનાં છે, પણ એ સવઁમાં કાયઁ કરવાનાર તો એક જ ઈશ્વર છે.</p>"
+  },
+  {
+    "content_id": "10046012007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:7",
+    "media_type": "Text",
+    "index_reference": "46012007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;પવિત્ર આત્માનું પ્રકટીકરણ દરેકને સામાન્ય હિત માટે આપવામાં આવ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046012008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:8",
+    "media_type": "Text",
+    "index_reference": "46012008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;આત્માથી એક જણને ડહાપણની વાતો આપેલી છે, એ જ આત્માથી બીજાને જ્ઞાનની વાતો,</p>"
+  },
+  {
+    "content_id": "10046012009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:9",
+    "media_type": "Text",
+    "index_reference": "46012009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;બિજાને એ જ આત્માથી વિશ્વાસનું દાન, કોઈને એ જ આત્માથી માંદાઓને સાજાં કરવાનું દાન;</p>"
+  },
+  {
+    "content_id": "10046012010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:10",
+    "media_type": "Text",
+    "index_reference": "46012010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;કેટલાકને ચમત્કારો કરવાનું પરાક્રમ, કેટલાકને પ્રબોધનું, અને કેટલાકને આત્માઓની પારખ કરવાનું દાન, વળી તે કેટલાકને વિવિધ ભાષાઓ બોલવાનું, અને કેટલાકને ભાષાંતર કરવાનું દાન બક્ષે છે.</p>"
+  },
+  {
+    "content_id": "10046012011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:11",
+    "media_type": "Text",
+    "index_reference": "46012011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;આ બધું એક જ અને તે જ આત્માનું કાયઁ છે, અને તે પોતાની ઇચ્છા પ્રમાણે પ્રત્યેકને કૃપાદાન વહેચી આપે છે.</p>"
+  },
+  {
+    "content_id": "10046012012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:12",
+    "media_type": "Text",
+    "index_reference": "46012012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;જેમ શરીર એક છે, અને તેનાં ઘણાં બધાં અવયવો છે, પણ બધા ભાગો મળીને એક શરીર બને છે, તે જ પ્રમાણે મસીહ વિશે છે.</p>"
+  },
+  {
+    "content_id": "10046012013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:13",
+    "media_type": "Text",
+    "index_reference": "46012013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;કેમકે યહૂદી, કે વિદેશી, ગુલામ કે સ્વતંત્ર, આપણ સવઁ એક આત્માનું બાપ્તિસ્મા પામીને એક શરીરરૂપ બન્યા, અને આપણ સવઁને એક જ આત્માનું પાન કરાવવામાં આવ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046012014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:14",
+    "media_type": "Text",
+    "index_reference": "46012014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;શરીરને એક નહિ પણ અનેક અવયવોથી બનાવવામાં આવ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046012015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:15",
+    "media_type": "Text",
+    "index_reference": "46012015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;હવે જો પગ કહે કે, “કેમકે હું હાથ નથી એટલે હું શરીરનો નથી.” તો તેથી તે શરીરથી મટી જતો નથી?</p>"
+  },
+  {
+    "content_id": "10046012016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:16",
+    "media_type": "Text",
+    "index_reference": "46012016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;વળી કાન કહે કે, “કેમકે હું આંખ નથી એટલે હું શરીરનો નથી.” તો તેથી શું તે શરીરનો ભાગ નથી?</p>"
+  },
+  {
+    "content_id": "10046012017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:17",
+    "media_type": "Text",
+    "index_reference": "46012017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;જો આખું શરીર આંખ હોય તો સંભળાય કેવી રીતે? અથવા જો આખું શરીર કાન હોય તો ગંધ પરખાય કેવી રીતે?</p>"
+  },
+  {
+    "content_id": "10046012018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:18",
+    "media_type": "Text",
+    "index_reference": "46012018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;પરંતુ ખરેખર ઈશ્વરે આપણા શરીરનાં ભાગોને ગોઠવ્યાં છે કે તેમની ઇચ્છા પ્રમાણે બધા અવયવોને ગોઠવેલાં છે.</p>"
+  },
+  {
+    "content_id": "10046012019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:19",
+    "media_type": "Text",
+    "index_reference": "46012019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;જો બધા એક જ અવયવ હોત તો શરીર કયાં હોત?</p>"
+  },
+  {
+    "content_id": "10046012020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:20",
+    "media_type": "Text",
+    "index_reference": "46012020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;આમ ધણાં અવયવો હોવા છતાં શરીર એક જ છે.</p>"
+  },
+  {
+    "content_id": "10046012021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:21",
+    "media_type": "Text",
+    "index_reference": "46012021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;આંખ હાથને કહી શકે નહિ કે, “મારે તારી જરૂર નથી,” વળી માથું પગને કહી શકે નહિ, “કે મારે તારી જરૂર નથી.”</p>"
+  },
+  {
+    "content_id": "10046012022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:22",
+    "media_type": "Text",
+    "index_reference": "46012022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;એનાંથી ઉલટું, જે અવયવો નબળાં દેખાય છે, તેઓ શરીર માટે અતિ આવશ્યક છે.</p>"
+  },
+  {
+    "content_id": "10046012023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:23",
+    "media_type": "Text",
+    "index_reference": "46012023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;જે અવયવોને આપણે ઓછાં મહત્વનાં માનીએ છીએ તેઓને આપણે વધુ માન આપીએ છીએ, જે અવયવોને ગુપ્ત રાખવાનાં હોય છે તેઓની આપણે વિશેષ કાળજી રાખીએ છીએ,</p>"
+  },
+  {
+    "content_id": "10046012024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:24",
+    "media_type": "Text",
+    "index_reference": "46012024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;તેથી દેખીતા અવયવોને ખાસ કાળજીની જરૂર નથી, પણ ઈશ્વરે શરીરને એવી રીતે ગોઠવ્યું છે કે, જે ભાગોને ઓછા મહત્વનાં છે તેમને વધારે માન આપ્યું છે.</p>"
+  },
+  {
+    "content_id": "10046012025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:25",
+    "media_type": "Text",
+    "index_reference": "46012025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;જેથી શરીરમાં ફાટફૂટ ન પડે, પણ આને લીધે બધા અવયવો હળીમળીને રહે.</p>"
+  },
+  {
+    "content_id": "10046012026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:26",
+    "media_type": "Text",
+    "index_reference": "46012026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;જો એક અવયવ દુઃખી થાય તો તેની સાથે તમામ અવયવને દુઃખ થાય છે. અને એક અવયવને માન મળે તો તમામને માન મળે છે.</p>"
+  },
+  {
+    "content_id": "10046012027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:27",
+    "media_type": "Text",
+    "index_reference": "46012027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;હવે તમે મસીહનું શરીર છો અને તમે બધાં તેનાં અવયવ છો.</p>"
+  },
+  {
+    "content_id": "10046012028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:28",
+    "media_type": "Text",
+    "index_reference": "46012028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;અને ઈશ્વરે મંડળીમાં સૌથી પહેલાં પ્રેષિતો, બિજા પ્રબોધકો, ત્રીજા ઉપદેશકો, પછી ચમત્કાર કરનારાઓ, અને પછી સાજાપણું આપનારાઓ, મદદગારો, અધિકારીઓ અને અન્યભાષા બોલનારાઓ.</p>"
+  },
+  {
+    "content_id": "10046012029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:29",
+    "media_type": "Text",
+    "index_reference": "46012029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;શું બધા પ્રેષિત છે? શું બધા પ્રબોધક છે? શું બધા ઉપદેશકો છે? શું બધા ચમત્કાર કરનાર છે?</p>"
+  },
+  {
+    "content_id": "10046012030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:30",
+    "media_type": "Text",
+    "index_reference": "46012030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;શું બધાને સાજા કરવાનું દાન છે? શું બધા અન્યભાષા બોલે છે? શું બધા ભાષાંતર કરનાર છે?</p>"
+  },
+  {
+    "content_id": "10046012031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 12:31",
+    "media_type": "Text",
+    "index_reference": "46012031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;હવે ઉત્તમ દાનો માટે ઝંખના રાખો. અને હવે હું તમને શ્રેષ્ઠ માર્ગ જણાવું છું.</p>"
+  },
+  {
+    "content_id": "10046013001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:1",
+    "media_type": "Text",
+    "index_reference": "46013001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;જો કે હું માણસોની કે દૂતોની ભાષાઓ બોલું, પણ મારામાં પ્રેમ ન હોય, તો હું માત્ર રણકાર કરનાર પિતળ કે ઝમકાર કરનાર ઝાંઝનાં જેવો છું.</p>"
+  },
+  {
+    "content_id": "10046013002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:2",
+    "media_type": "Text",
+    "index_reference": "46013002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;જો મને પ્રબોધ કરવાનું દાન હોય અને ભવિષ્યમાં જે બનવાનું છે તે બધું હું જાણતો હોઉં, અને જો હું પવઁતોને પણ ખસેડી શકું એવો મને વિશ્વાસ હોય પણ મારામાં પ્રેમ ન હોય તો હું કંઈ નથી.</p>"
+  },
+  {
+    "content_id": "10046013003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:3",
+    "media_type": "Text",
+    "index_reference": "46013003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;મારી પાસેની તમામ સંપતી હું ગરીબોને આપી દઉં અને જો હું મારું શરીર અગ્નિને સોઁપુ, પણ મારામાં પ્રેમ ન હોય તો મને કંઇ લાભ નથી.</p>"
+  },
+  {
+    "content_id": "10046013004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:4",
+    "media_type": "Text",
+    "index_reference": "46013004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;પ્રેમ ધીરજવાન છે, પ્રેમ કરુણાળુ છે, તે અદેખાઈ રાખતો નથી, બડાશ મારતો નથી કે અભિમાન કરતો નથી.</p>"
+  },
+  {
+    "content_id": "10046013005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:5",
+    "media_type": "Text",
+    "index_reference": "46013005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;તે બીજાઓનું અપમાન કરતો નથી, પોતાનું જ હિત જોતો નથી, તે સહેલાયથી ખીજવાતો નથી, અપકારને લેખવતો નથી, ખોટા કાયોઁનો કોઇ હિસાબ રાખતો નથી.</p>"
+  },
+  {
+    "content_id": "10046013006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:6",
+    "media_type": "Text",
+    "index_reference": "46013006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;પ્રેમ દુષ્ટતામાં આનંદ માનતો નથી, પરંતુ સત્યમાં હર્ષ પામે છે.</p>"
+  },
+  {
+    "content_id": "10046013007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:7",
+    "media_type": "Text",
+    "index_reference": "46013007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;તે હંમેશા સાચવે છે, હંમેશા વિશ્વાસ રાખે છે, હંમેશા આશા રાખે છે, હંમેશા સહન કરે છે.</p>"
+  },
+  {
+    "content_id": "10046013008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:8",
+    "media_type": "Text",
+    "index_reference": "46013008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;પ્રેમ કદી ખૂટતો નથી. પરંતુ પ્રબોધ કરવાનું દાન હશે તો તે લોપ થશે; જો ભાષાઓ હશે તો તેનો અંત આવશે; જો જ્ઞાન હશે તો જતું રહેશે.</p>"
+  },
+  {
+    "content_id": "10046013009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:9",
+    "media_type": "Text",
+    "index_reference": "46013009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;પરંતુ આપણે અપૂણઁ જાણીએ છીએ, અને અપૂર્ણ પ્રબોધ કરીએ છીએ;</p>"
+  },
+  {
+    "content_id": "10046013010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:10",
+    "media_type": "Text",
+    "index_reference": "46013010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;પણ જયારે સંપૂર્ણતા આવશે ત્યારે અપૂણઁતા જતી રહેશે.</p>"
+  },
+  {
+    "content_id": "10046013011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:11",
+    "media_type": "Text",
+    "index_reference": "46013011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;જયારે હું બાળક હતો, ત્યારે હું બાળકના જેવું બોલતો હતો, બાળકના જેવું વિચારતો હતો અને બાળકના જેવું સમજતો હતો. પણ હવે જયારે હું પુખ્ત વયનો થયો, ત્યારે મેં બાળકની જેમ વર્તવાનું છોડી દીધું.</p>"
+  },
+  {
+    "content_id": "10046013012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:12",
+    "media_type": "Text",
+    "index_reference": "46013012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;કેમકે હમણાં આપણે અરીસામાં પ્રતિબિંબ જોઈએ છીએ, પણ પછી આપણે મોંઢામોઢ જોઈશું. હમણાં હું અપૂણઁ જાણું છું પછી હું સંપૂર્ણપણે જાણીશ, જેમ હું પણ સંપૂણઁપણે ઓળખાયો છું તેમ.</p>"
+  },
+  {
+    "content_id": "10046013013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 13:13",
+    "media_type": "Text",
+    "index_reference": "46013013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;હવે વિશ્વાસ, આશા અને પ્રેમ એ ત્રણે સદાકાળ ટકી રહે છે: પરંતુ એ સર્વમાં પ્રેમ શ્રેષ્ઠ છે.</p>"
+  },
+  {
+    "content_id": "10046014001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:1",
+    "media_type": "Text",
+    "index_reference": "46014001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;પ્રેમને અનુસરો અને આત્મિક દાનોની ઈચ્છા રાખો, વિશેષ કરીને પ્રબોધ કરવાની.</p>"
+  },
+  {
+    "content_id": "10046014002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:2",
+    "media_type": "Text",
+    "index_reference": "46014002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;કેમકે જે કોઇ ભાષા બોલે છે માણસો સાથે નહિ પણ ઈશ્વર સાથે વાત કરે છે, કોઇ તેને સમજતું નથી પણ તેઓ આત્મામાં મઁમો બોલે છે.</p>"
+  },
+  {
+    "content_id": "10046014003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:3",
+    "media_type": "Text",
+    "index_reference": "46014003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;પણ જે પ્રબોધ કરે છે, તે લોકોને મજબુત કરવાને, ઉત્તેજન આપવાને, અને દિલાસો આપવાને બોલે છે;</p>"
+  },
+  {
+    "content_id": "10046014004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:4",
+    "media_type": "Text",
+    "index_reference": "46014004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;જે કોઇ અન્યભાષા બોલે છે તે પોતાની જ ઉન્નતિ કરે છે, પણ જે પ્રબોધ કરે છે, તે મંડળીની ઉન્નતિ કરે છે.</p>"
+  },
+  {
+    "content_id": "10046014005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:5",
+    "media_type": "Text",
+    "index_reference": "46014005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;મારી એવી ઇચ્છા છે બધા અન્યભાષા બોલે, પણ તમે બધા પ્રબોધ કરી શકો એ હું વધારે ઈચ્છું છું; જે પ્રબોધ કરે છે તે અન્યભાષા બોલનાર કરતાં મોટો છે, ભાષાઓ બોલનાર, જો મંડળીની ઉન્નતી કરવા માટે ભાષાંતર ન કરે, તો તેનાં કરતાં પ્રબોધ કરનાર ઉત્તમ છે.</p>"
+  },
+  {
+    "content_id": "10046014006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:6",
+    "media_type": "Text",
+    "index_reference": "46014006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;હવે ભાઈઓ અને બહેનો, જો હું તમારી પાસે આવું અને અન્યભાષા બોલું અને જયાં સુધી હું પ્રકટીકરણ, જ્ઞાન, પ્રબોધકે શિખામણરૂપ વચનો તમારી આગળ ન બોલું તો તમને શું લાભ?</p>"
+  },
+  {
+    "content_id": "10046014007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:7",
+    "media_type": "Text",
+    "index_reference": "46014007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;એમ જ અવાજ કાઢનારા નિર્જીવ સાધનો, જેવાં કે વાંસળી અથવા વાજાં જો અલગ અલગ અવાજ ન કાઢે, તો શું વાગે છે તે કેમ માલૂમ પડે?</p>"
+  },
+  {
+    "content_id": "10046014008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:8",
+    "media_type": "Text",
+    "index_reference": "46014008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;વળી, જો રણશિંગડું યોગ્ય સૂર કાઢે નહિ તો યુધ્ધ માટે કોણ તૈયાર થાય?</p>"
+  },
+  {
+    "content_id": "10046014009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:9",
+    "media_type": "Text",
+    "index_reference": "46014009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;તે જ પ્રમાણે જો સમજી શકાય તેવાં શબ્દો ન બોલો, તો બોલેલી વાત કેવી રીતે સમજાય? કેમકે એમ કરવાથી તમે હવામાં બોલનાર જેવા થશો.</p>"
+  },
+  {
+    "content_id": "10046014010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:10",
+    "media_type": "Text",
+    "index_reference": "46014010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;આ જગતમાં જુદી જુદી ઘણી ભાષાઓ છે. તેમાની એકે અથઁ વગરની નથી.</p>"
+  },
+  {
+    "content_id": "10046014011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:11",
+    "media_type": "Text",
+    "index_reference": "46014011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;તેથી જો હું અમુક ભાષાનો અથઁ ન જાણું તો બોલનારની આગળ હું પરદેશી જેવો થઈશ, અને બોલનાર મારી આગળ પરદેશી જેવો થશે.</p>"
+  },
+  {
+    "content_id": "10046014012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:12",
+    "media_type": "Text",
+    "index_reference": "46014012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;એ માટે તમે પણ આત્માના દાન પ્રાપ્ત કરવા માટે તમે આતુર છો, માટે મંડળીની ઉન્નતીને માટે કોશિશ કરો.</p>"
+  },
+  {
+    "content_id": "10046014013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:13",
+    "media_type": "Text",
+    "index_reference": "46014013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;એ માટે અન્યભાષા બોલનારે પ્રાથઁના કરવી જોઈએ કે જે તે બોલે છે તેનો અથઁ સમજાવી શકે.</p>"
+  },
+  {
+    "content_id": "10046014014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:14",
+    "media_type": "Text",
+    "index_reference": "46014014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;હું અન્ય ભાષામાં પ્રાર્થના કરું, તો મારો આત્મા પ્રાર્થના કરે છે, પરંતુ મારી સમજશકિત નિષ્ફળ છે.</p>"
+  },
+  {
+    "content_id": "10046014015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:15",
+    "media_type": "Text",
+    "index_reference": "46014015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;તો હું શું કરું? હું મારા આત્માથી પ્રાથઁના કરીશ, હું મારી સમજશકિતથી પણ પ્રાર્થના કરીશ; હું મારા આત્માથી ગાઈશ અને મારી સમજશકિતથી પણ ગાઈશ.</p>"
+  },
+  {
+    "content_id": "10046014016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:16",
+    "media_type": "Text",
+    "index_reference": "46014016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;જયારે તમે આત્માથી ઈશ્વરની સ્તુતિ કરો તો પછી ત્યાં બેઠેલો અભણ માણસ તારી આભારસ્તુતિ સાંભળીને આમીન શી રીતે કહેશે? કેમકે તેઓ તમારું બોલવું સમજતા નથી.</p>"
+  },
+  {
+    "content_id": "10046014017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:17",
+    "media_type": "Text",
+    "index_reference": "46014017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;તમે સારી રીતે આભારસ્તુતિ કરો છો પણ અન્ય લોકોની ઉન્નતિ થતી નથી.</p>"
+  },
+  {
+    "content_id": "10046014018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:18",
+    "media_type": "Text",
+    "index_reference": "46014018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;તમો સર્વનાં કરતાં હું વધારે ભાષાઓ બોલું છું માટે ઈશ્વરનો આભાર માનું છું.</p>"
+  },
+  {
+    "content_id": "10046014019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:19",
+    "media_type": "Text",
+    "index_reference": "46014019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;પરંતુ મંડળીમાં અન્ય ભાષાઓમાં દસ હજાર શબ્દો બોલવાં કરતાં બીજાઓને શીખવવા સમજવા લાયક પાંચ શબ્દો બોલવાનું હું વધારે પસંદ કરું છું.</p>"
+  },
+  {
+    "content_id": "10046014020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:20",
+    "media_type": "Text",
+    "index_reference": "46014020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;ભાઈઓ અને બહેનો, સમજણમાં બાળક ન થાઓ. ભૂંડાઈની બાબતોમાં બાળકો જેવા બનો, પણ સમજણમાં પ્રૉઢ બનો.</p>"
+  },
+  {
+    "content_id": "10046014021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:21",
+    "media_type": "Text",
+    "index_reference": "46014021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;નિયમશાસ્ત્રમાં કહેવામાં આવ્યું છે કે: “અન્યભાષા બોલનારા વડે અને વિદેશોનાં હોઠો વડે; હું આ લોકોની સાથે બોલીશ; એમ છતાં તેઓ મારું સાંભળશે નહિ; એમ પ્રભુ કહે છે.”</p>"
+  },
+  {
+    "content_id": "10046014022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:22",
+    "media_type": "Text",
+    "index_reference": "46014022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;આમ અન્ય ભાષાઓ વિશ્વાસીઓને નહિ પણ અવિશ્વાસીઓને ચિન્હરૂપ છે; પણ પ્રબોધ, અવિશ્વાસીઓને નહિ પણ વિશ્વાસીઓને માટે છે.</p>"
+  },
+  {
+    "content_id": "10046014023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:23",
+    "media_type": "Text",
+    "index_reference": "46014023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;તેથી જો આખી મંડળી ભેગી થાય અને દરેક અન્ય ભાષાઓમાં બોલે, અને અભણો અથવા અવિશ્વાસીઓ અંદર આવે, તો તમે ઘેલા છો એમ તેઓ નહિ કહે?</p>"
+  },
+  {
+    "content_id": "10046014024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:24",
+    "media_type": "Text",
+    "index_reference": "46014024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;પણ જો અવિશ્વાસી કે અભણ અંદર આવે કે જયારે સવઁ પ્રબોધ કરતાં હોય, તેઓને પાપની ખાતરી થાય છે અને તેના વડે તેનો ન્યાય થશે.</p>"
+  },
+  {
+    "content_id": "10046014025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:25",
+    "media_type": "Text",
+    "index_reference": "46014025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;અને તેમના હ્રદયની ગુપ્ત વાતો પ્રગટ થાય છે. અને તે ઘુંટણે પડીને ઈશ્વરનું ભજન કરશે, અને ખરેખર તમારામાં ઈશ્વર છે એવું તે જાહેર કરશે.</p>"
+  },
+  {
+    "content_id": "10046014026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:26",
+    "media_type": "Text",
+    "index_reference": "46014026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;તો પછી ભાઈઓ અને બહેનો, આપણે શું કહીએ? તમે જયારે એકઠાં થાવ છો, ત્યારે કોઈ ગીત ગાય છે, કોઈ ઉપદેશ કરે છે, કોઈ પ્રકટીકરણ જાહેર કરે છે, કોઈ અન્યભાષા બોલે છે, અને કોઈ તેનો અર્થ સમજાવે છે. પણ જે કાંઈ તમે કરો તે બધું જ મંડળીની ઉન્નતિને અર્થે થવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046014027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:27",
+    "media_type": "Text",
+    "index_reference": "46014027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;જો કોઇ અન્યભાષા બોલે, તો બે કે વધુમાં વધુ ત્રણ જણ બોલે, અને તે પણ વારાફરતી, અને એક તેનો અથઁ સમજાવે.</p>"
+  },
+  {
+    "content_id": "10046014028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:28",
+    "media_type": "Text",
+    "index_reference": "46014028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;પરંતુ ભાષાંતર કરી શકે એવો કોઈ ન હોય તો મંડળીમાં બોલનારે શાંત રહીને મનોમન ઈશ્વરની સાથે બોલવું.</p>"
+  },
+  {
+    "content_id": "10046014029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:29",
+    "media_type": "Text",
+    "index_reference": "46014029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;બે કે ત્રણ પ્રબોધ કરે અને બીજા તે શું કહે છે તેની તુલના કરે.</p>"
+  },
+  {
+    "content_id": "10046014030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:30",
+    "media_type": "Text",
+    "index_reference": "46014030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;અને જો બેઠેલાંમાના કોઇને પ્રકટીકરણ થાય, તો પ્રથમ બોલનારે બોલવાનું બંધ કરવું,</p>"
+  },
+  {
+    "content_id": "10046014031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:31",
+    "media_type": "Text",
+    "index_reference": "46014031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;કેમકે સવઁ શીખે અને ઉત્તેજન પામે એ હેતુથી તમારે વારાફરતી પ્રબોધ કરવો.</p>"
+  },
+  {
+    "content_id": "10046014032",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:32",
+    "media_type": "Text",
+    "index_reference": "46014032",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>32</sup>&nbsp;પ્રબોધકનાં આત્માઓ પ્રબોધકને આધીન છે.</p>"
+  },
+  {
+    "content_id": "10046014033",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:33",
+    "media_type": "Text",
+    "index_reference": "46014033",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>33</sup>&nbsp;કેમકે ઈશ્વર અવ્યવસ્થાનો નહિ પણ વ્યવસ્થાના ઈશ્વર છે, જેમ બીજે પ્રભુના લોકોમાં ચાલે છે તેમ.</p>"
+  },
+  {
+    "content_id": "10046014034",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:34",
+    "media_type": "Text",
+    "index_reference": "46014034",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>34</sup>&nbsp;મંડળીમાં સ્ત્રીઓએ છાના રહેવું. તેઓને બોલવાની પરવાનગી નથી, પણ શાસ્ત્રમાં જણાવ્યાં પ્રમાણે તેઓએ આધીનતામાં રહેવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046014035",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:35",
+    "media_type": "Text",
+    "index_reference": "46014035",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>35</sup>&nbsp;જો તેઓને કાંઈ જાણવાની ઇચ્છા હોય તો તેઓ ઘરે પોતાના પતિને પૂછે; કેમકે મંડળીમાં સ્ત્રીઓએ કાંઈ બોલવું તે શોભારૂપ નથી.</p>"
+  },
+  {
+    "content_id": "10046014036",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:36",
+    "media_type": "Text",
+    "index_reference": "46014036",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>36</sup>&nbsp;ઈશ્વરનું વચન શું તમારાથી આવ્યું? કે તે શું એકલા તમને પ્રાપ્ત થયું?</p>"
+  },
+  {
+    "content_id": "10046014037",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:37",
+    "media_type": "Text",
+    "index_reference": "46014037",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>37</sup>&nbsp;જો કોઇ પોતાને પ્રબોધક કે આત્માથી દાન પામેલો ધારે તો જે વાતો તમારા પર લખું છું. તેઓ પ્રભુની આજ્ઞા છે એવું તેણે માનવું.</p>"
+  },
+  {
+    "content_id": "10046014038",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:38",
+    "media_type": "Text",
+    "index_reference": "46014038",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>38</sup>&nbsp;પણ જો કોઇ અજ્ઞાન હોય તો તે ભલે પોતાની અજ્ઞાનતામાં રહે.</p>"
+  },
+  {
+    "content_id": "10046014039",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:39",
+    "media_type": "Text",
+    "index_reference": "46014039",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>39</sup>&nbsp;તેથી, મારા ભાઈઓ અને બહેનો, પ્રબોધ કરવાની અભિલાષા રાખો, અને અન્ય ભાષામાં બોલનારને અટકાવો નહિ.</p>"
+  },
+  {
+    "content_id": "10046014040",
+    "version": "1.0.2",
+    "title": "1 Corinthians 14:40",
+    "media_type": "Text",
+    "index_reference": "46014040",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>40</sup>&nbsp;પણ તમે જે કાંઈ કરો, તે બધું જ ઉચિત અને વ્યવસ્થિત રીતે કરો.</p>"
+  },
+  {
+    "content_id": "10046015001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:1",
+    "media_type": "Text",
+    "index_reference": "46015001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;હવે ભાઈઓ અને બહેનો, તમને અગાઉ પ્રગટ કરેલ સુસમાચાર શું છે તે હું અમને યાદ કરાવવા માંગુ છું, જે તમને મળ્યા અને તેના પર તમે ઉભાં છો.</p>"
+  },
+  {
+    "content_id": "10046015002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:2",
+    "media_type": "Text",
+    "index_reference": "46015002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;આ સુસમાચારથી તમારો ઉધ્ધાર થયો છે, મેં તમને ઉપદેશ કયોઁ તે જ પ્રમાણે જો તમે તેને પકડી રાખ્યો હશે, અને આવઁથા વિશ્વાસ કયોઁ નહિ હોય તો.</p>"
+  },
+  {
+    "content_id": "10046015003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:3",
+    "media_type": "Text",
+    "index_reference": "46015003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;મને જે પ્રાપ્ત થયું તે મેં તમને પહેલેથીજ જણાવી દીધું છે કે: શાસ્ત્ર પ્રમાણે મસીહ આપણા પાપોને માટે મરણ પામ્યા;</p>"
+  },
+  {
+    "content_id": "10046015004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:4",
+    "media_type": "Text",
+    "index_reference": "46015004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;તેમને દફનાવવામાં આવ્યા; અને શાસ્ત્ર પ્રમાણે ત્રીજે દિવસે તેઓને સજીવન કરવામાં આવ્યા.</p>"
+  },
+  {
+    "content_id": "10046015005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:5",
+    "media_type": "Text",
+    "index_reference": "46015005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;અને તેઓ કેફાને દેખાયા, અને પછી બારને.</p>"
+  },
+  {
+    "content_id": "10046015006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:6",
+    "media_type": "Text",
+    "index_reference": "46015006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;ત્યાર પછી એક સાથે પાંચસો કરતાં વધારે ભાઈઓ અને બહેનોને તેમણે દર્શન દીધું. તેમાંનાં કેટલાક સુઈ ગયા છે, પણ ઘણાં હજી હયાત છે.</p>"
+  },
+  {
+    "content_id": "10046015007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:7",
+    "media_type": "Text",
+    "index_reference": "46015007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;પછી યાકોબને દેખાયા, અને ત્યાર બાદ તમામ પ્રેષિતોને.</p>"
+  },
+  {
+    "content_id": "10046015008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:8",
+    "media_type": "Text",
+    "index_reference": "46015008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;જાણે મોડો જન્મ્યો હોઉં તેમ, સૌથી છેલ્લા મને પણ તેમણે દર્શન આપ્યું.</p>"
+  },
+  {
+    "content_id": "10046015009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:9",
+    "media_type": "Text",
+    "index_reference": "46015009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;બધા જ પ્રેષિતોમાં હું સૌથી નાનો છું અને ઈશ્વરની મંડળીની મેં સતાવણી કરી તેને લીધે હું પ્રેષિત કહેવડાવવાને પણ યોગ્ય નથી.</p>"
+  },
+  {
+    "content_id": "10046015010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:10",
+    "media_type": "Text",
+    "index_reference": "46015010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;પરંતુ હું જે છું તે ઈશ્વરની કૃપાથી છું અને એ કૃપા નિરર્થક નીવડી નથી. કારણ કે મેં બીજા તમામ કરતાં વધારે શ્રમ કયોઁ છે, જો કે, મેં નહિ પણ ઈશ્વરની કૃપા જે મારી સાથે છે.</p>"
+  },
+  {
+    "content_id": "10046015011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:11",
+    "media_type": "Text",
+    "index_reference": "46015011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;પછી, ગમે તો હું હોઉ કે તેઓ, અમે એ ઉપદેશ કરીએ છીએ, અને તમે તે વિશ્વાસ કર્યો છે.</p>"
+  },
+  {
+    "content_id": "10046015012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:12",
+    "media_type": "Text",
+    "index_reference": "46015012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;પણ જો હવે મસીહ મૂએલાંમાંથી સજીવન થયા છે, તેમ છતાં તમારાંંમાંના કેટલાક એવું શા માટે કહે છે કે મૂએલાંઓ નું પુનરુત્થાન નથી?</p>"
+  },
+  {
+    "content_id": "10046015013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:13",
+    "media_type": "Text",
+    "index_reference": "46015013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;જો મૂએલાંનું પુનરુત્થાન નથી તો મસીહ પણ હજી ઉઠયા નથી;</p>"
+  },
+  {
+    "content_id": "10046015014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:14",
+    "media_type": "Text",
+    "index_reference": "46015014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;અને જો મસીહ ઉઠયા નથી તો પછી અમારો ઉપદેશ વ્યર્થ છે અને તમારો વિશ્વાસ પણ વ્યર્થ છે.</p>"
+  },
+  {
+    "content_id": "10046015015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:15",
+    "media_type": "Text",
+    "index_reference": "46015015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;વળી અમે ઇશ્વરના જુઠા સાક્ષી છીએ, કેમકે અમે ઈશ્વર વિશે એવી સાક્ષી આપીએ છીએ કે તેમણે મસીહને મુએલામાંથી ઊઠાડયા, પણ જો ખરેખર મૂએલા ઊઠતા નથી તો તેમણે તેમને ઉઠાડયા નથી.</p>"
+  },
+  {
+    "content_id": "10046015016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:16",
+    "media_type": "Text",
+    "index_reference": "46015016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;કેમકે જો મૂએલાં સજીવન થતાં નથી તો મસીહ પણ સજીવન થયા નથી;</p>"
+  },
+  {
+    "content_id": "10046015017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:17",
+    "media_type": "Text",
+    "index_reference": "46015017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;અને જો મસીહ ઉઠયા નથી, તો તમારો વિશ્વવાસ વ્યથઁ છે; હજી સુધી તમે તમારા પાપમાં છો.</p>"
+  },
+  {
+    "content_id": "10046015018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:18",
+    "media_type": "Text",
+    "index_reference": "46015018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;વળી મસીહમાં જેઓ ઊંઘી ગયા છે, તેઓ પણ નાશ પામ્યા છે.</p>"
+  },
+  {
+    "content_id": "10046015019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:19",
+    "media_type": "Text",
+    "index_reference": "46015019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;જો આપણે માત્ર આ જીવનમાં મસીહ પર આશા રાખી હોય તો સવઁ લોકો કરતાં આપણે વધારે દયાપાત્ર છીએ.</p>"
+  },
+  {
+    "content_id": "10046015020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:20",
+    "media_type": "Text",
+    "index_reference": "46015020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;પણ હકીકત એ છે કે મસીહ તો મરણમાંથી સાચે જ ઊઠયાં છે, અને તેઓ ઊંધી ગયેલાઓનું પ્રથમફળ થયાં છે.</p>"
+  },
+  {
+    "content_id": "10046015021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:21",
+    "media_type": "Text",
+    "index_reference": "46015021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;કેમકે એક માણસ દ્રારા મરણ આવ્યું, માટે માણસ દ્રારા મૂએલાંનું પુનરુત્થાન પણ આવ્યું.</p>"
+  },
+  {
+    "content_id": "10046015022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:22",
+    "media_type": "Text",
+    "index_reference": "46015022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;કેમકે આદમ દ્રારા સવઁ મરણ પામ્યાં, તેથી મસીહ દ્રારા સવઁ સજીવન થશે.</p>"
+  },
+  {
+    "content_id": "10046015023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:23",
+    "media_type": "Text",
+    "index_reference": "46015023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;પણ દરેક પોતપોતાના ક્રમ પ્રમાણે: મસીહ, પ્રથમફળ; જ્યારે તે આવશે, જેઓ તેમના છે.</p>"
+  },
+  {
+    "content_id": "10046015024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:24",
+    "media_type": "Text",
+    "index_reference": "46015024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;જયારે તે ઈશ્વર પિતાને રાજ્ય હાથમાં સોંપી દેશે, પછી તે રાજય સત્તા તથા અધિકાર અને પરાક્રમનો નાશ કરશે, ત્યારે જ અંત આવશે.</p>"
+  },
+  {
+    "content_id": "10046015025",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:25",
+    "media_type": "Text",
+    "index_reference": "46015025",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>25</sup>&nbsp;કેમકે જયાં સુધી પોતાના બધા શત્રુઓને પગ નીચે નહિ દાબે ત્યાં સુધી તેમણે રાજ કરવું જોઈએ.</p>"
+  },
+  {
+    "content_id": "10046015026",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:26",
+    "media_type": "Text",
+    "index_reference": "46015026",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>26</sup>&nbsp;છેલ્લો જે શત્રુ પરાજય પામશે તે મરણ છે.</p>"
+  },
+  {
+    "content_id": "10046015027",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:27",
+    "media_type": "Text",
+    "index_reference": "46015027",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>27</sup>&nbsp;કેમકે “તેમણે સઘળું તેમનાં પગ નીચે આધીન કયુઁ છે.” પણ જયારે તેઓ કહે છે કે “સઘળું” તેમને સોંપવામાં આવ્યું છે, તો એ સ્પષ્ટ થાય છે કે આમાં ઇશ્વરનો સમાવેશ થતો નથી, જેમણે બધું મસીહને આધીન કયુઁ.</p>"
+  },
+  {
+    "content_id": "10046015028",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:28",
+    "media_type": "Text",
+    "index_reference": "46015028",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>28</sup>&nbsp;જયારે તે આ કરશે, ત્યારે પુત્ર પોતે પણ આધીન થશે જેણે સવઁને તેમને આધીન કયાઁ છે, જેથી ઈશ્વર સર્વોપરી થાય.</p>"
+  },
+  {
+    "content_id": "10046015029",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:29",
+    "media_type": "Text",
+    "index_reference": "46015029",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>29</sup>&nbsp;જો હવે પુનરુત્થાન ન હોય તો જેઓ મૂએલાને માટે બાપ્તિસ્મા લે છે તેનું શું? જો મૂએલાં સજીવન ન થતા હોય તો તેઓને માટે લોકો કેમ બાપ્તિસ્મા લે છ?</p>"
+  },
+  {
+    "content_id": "10046015030",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:30",
+    "media_type": "Text",
+    "index_reference": "46015030",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>30</sup>&nbsp;અને આપણે પણ શા માટે હર પળે જોખમમાં પડીએ છીએ?</p>"
+  },
+  {
+    "content_id": "10046015031",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:31",
+    "media_type": "Text",
+    "index_reference": "46015031",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>31</sup>&nbsp;હું દરરોજ મરણનો સામનો કરું છું, હા, જેમ હું આપણા પ્રભુ મસીહ ઈસુમાં તમારા વિશે ગવઁ અનુભવુ છું.</p>"
+  },
+  {
+    "content_id": "10046015032",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:32",
+    "media_type": "Text",
+    "index_reference": "46015032",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>32</sup>&nbsp;જો હું જંગલી પશુઓ જેવા એફેસસના માણસો સાથે લડયો તો મને તેનો શો લાભ? જો મૂએલાં ઊઠતા ન હોય, “તો ચાલો આપણે ખાઈએ, પીએ, કારણ કે કાલે આપણે મરવાનું છે.”</p>"
+  },
+  {
+    "content_id": "10046015033",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:33",
+    "media_type": "Text",
+    "index_reference": "46015033",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>33</sup>&nbsp;ભરમાઈ જશો નહિ: “ખરાબ સંગત સારા ચરિત્રને બગાડે છે.”</p>"
+  },
+  {
+    "content_id": "10046015034",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:34",
+    "media_type": "Text",
+    "index_reference": "46015034",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>34</sup>&nbsp;જાગૃત થાઓ અને પાપ કરવાનું બંધ કરો, કેમકે કેટલાક જેમને ઇશ્વરનું જ્ઞાન નથી, તમને શરમાવવા માટે હું એ કહું છું.</p>"
+  },
+  {
+    "content_id": "10046015035",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:35",
+    "media_type": "Text",
+    "index_reference": "46015035",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>35</sup>&nbsp;પણ કોઈ પૂછશે કે, “મૂએલાં કેવી રીતે સજીવન થાય છે? અને તેઓ કેવાં પ્રકારનાં શરીર ધારણ કરશે?”</p>"
+  },
+  {
+    "content_id": "10046015036",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:36",
+    "media_type": "Text",
+    "index_reference": "46015036",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>36</sup>&nbsp;કેવી મૂર્ખાંઈ! તું પોતે જે વાવે છે તે જો ન મરે તો તે સજીવન થશે નહિ.</p>"
+  },
+  {
+    "content_id": "10046015037",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:37",
+    "media_type": "Text",
+    "index_reference": "46015037",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>37</sup>&nbsp;જ્યારે તમે વાવો છો, તે જે શરીર થવાનું છે તે વાવતા નથી, પણ ફક્ત બી હોય છે, કદાચ ઘઉંનાં કે બીજા કશાનાં હોય.</p>"
+  },
+  {
+    "content_id": "10046015038",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:38",
+    "media_type": "Text",
+    "index_reference": "46015038",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>38</sup>&nbsp;પણ ઈશ્વર પોતાની ઇચ્છા પ્રમાણે તમને શરીર આપે છે, અને દરેક પ્રકારનાં બીને પોતાનું ખાસ શરીર હોય છે.</p>"
+  },
+  {
+    "content_id": "10046015039",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:39",
+    "media_type": "Text",
+    "index_reference": "46015039",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>39</sup>&nbsp;બધા શરીર એક સરખા નથી: માણસોને એક પ્રકારનું શરીર, પશુઓને બીજું, પક્ષીઓને બીજા અને માછલાંને બીજા.</p>"
+  },
+  {
+    "content_id": "10046015040",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:40",
+    "media_type": "Text",
+    "index_reference": "46015040",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>40</sup>&nbsp;સ્વગીઁય શરીરો છે અને પૃથ્વી પરનાં શરીરો છે; પણ સ્વગીઁય શરીરોનું સૌદર્ય અલગ અને પૃથ્વી પરનાં શરીરોનું સૌદર્ય અલગ હોય છે.</p>"
+  },
+  {
+    "content_id": "10046015041",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:41",
+    "media_type": "Text",
+    "index_reference": "46015041",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>41</sup>&nbsp;સૂર્યનું તેજ એક પ્રકારનું, અને ચંદ્રનું તેજ બીજું અને તારાઓનું તેજ જુદુ; કેમકે તારા તારાનાં તેજમાં પણ ફેર હોય છે.</p>"
+  },
+  {
+    "content_id": "10046015042",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:42",
+    "media_type": "Text",
+    "index_reference": "46015042",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>42</sup>&nbsp;મૂએલાનાં પુનરુત્થાનમાં પણ એવુ જ થશે. જે શરીર વાવવામાં આવે છે તે નાશવંત છે, એ તો અવિનાશમાં ઊઠાડાય છે.</p>"
+  },
+  {
+    "content_id": "10046015043",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:43",
+    "media_type": "Text",
+    "index_reference": "46015043",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>43</sup>&nbsp;તે અપમાનમા વવાય છે, અને ગૌરવમાં ઊઠાડાય છે; નિબઁળતામાં વવાય છે, અને પરાક્રમમાં ઉઠાડાય છે;</p>"
+  },
+  {
+    "content_id": "10046015044",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:44",
+    "media_type": "Text",
+    "index_reference": "46015044",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>44</sup>&nbsp;કુદરતી શરીર વવાય છે, આત્મિક શરીર ઊઠાડાય છે. જો કુદરતી શરીર છે તો આત્મિક શરીર પણ છે.</p>"
+  },
+  {
+    "content_id": "10046015045",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:45",
+    "media_type": "Text",
+    "index_reference": "46015045",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>45</sup>&nbsp;એમ લખેલું છે કે: “પ્રથમ મનુષ્ય આદમ સજીવ પ્રાણી થયો, પણ છેલ્લો આદમ, જીવન આપનાર આત્મા થયો.”</p>"
+  },
+  {
+    "content_id": "10046015046",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:46",
+    "media_type": "Text",
+    "index_reference": "46015046",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>46</sup>&nbsp;આત્મિક પહેલાં આવ્યું ન હતું, પણ કુદરતી, અને પછી આત્મિક.</p>"
+  },
+  {
+    "content_id": "10046015047",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:47",
+    "media_type": "Text",
+    "index_reference": "46015047",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>47</sup>&nbsp;પહેલો માણસ પૃથ્વીની ધૂળમાંથી આવ્યો હતો; બીજો માણસ સ્વર્ગમાંથી આવ્યો.</p>"
+  },
+  {
+    "content_id": "10046015048",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:48",
+    "media_type": "Text",
+    "index_reference": "46015048",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>48</sup>&nbsp;જેઓ પૃથ્વીનાં છે, તેવાં જ જેઓ પૃથ્વીનાં છે તેઓ પણ છે; અને જેઓ સ્વગીઁય માણસ છે, તેવાં જ જેઓ સ્વગીઁય છે તેઓ પણ છે.</p>"
+  },
+  {
+    "content_id": "10046015049",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:49",
+    "media_type": "Text",
+    "index_reference": "46015049",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>49</sup>&nbsp;જેમ આપણે પૃથ્વી પરનાં માણસની પ્રતિમાં પ્રમાણે જન્મ્યાં છે, તેમ સ્વગીઁય પ્રતિમાં પણ ધારણ કરીશું.</p>"
+  },
+  {
+    "content_id": "10046015050",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:50",
+    "media_type": "Text",
+    "index_reference": "46015050",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>50</sup>&nbsp;ભાઈઓ અને બહેનો, હું તમને જણાવું છું કે, માંસ અને લોહી ઈશ્વરના રાજ્યનો વારસો પામી શકશે નહિ, તેમજ વિનાશીપણું અવિનાશીપણાનો વારસો પામી શક્તા નથી.</p>"
+  },
+  {
+    "content_id": "10046015051",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:51",
+    "media_type": "Text",
+    "index_reference": "46015051",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>51</sup>&nbsp;સાંભળો, હું તમને એક રહસ્ય ક્હું છું! આપણે બધા ઊંઘીશું નહિ, પણ આપણે રૂપાંતર પામીશું,</p>"
+  },
+  {
+    "content_id": "10046015052",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:52",
+    "media_type": "Text",
+    "index_reference": "46015052",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>52</sup>&nbsp;એક ક્ષણમાં, આંખના પલકારામાં, છેલ્લું રણશિંગડું વાગતાં, કેમકે રણશિંગડું વાગશે, અને મૂએલા અવિનાશી થઈને ઊઠશે, અને આપણું રૂપાંતર થશે.</p>"
+  },
+  {
+    "content_id": "10046015053",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:53",
+    "media_type": "Text",
+    "index_reference": "46015053",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>53</sup>&nbsp;કેમકે આ વિનાશીને અવિનાશીપણું ધારણ કરવું પડશે, અને મત્યઁને અમરપણું ધારણ કરવું પડશે.</p>"
+  },
+  {
+    "content_id": "10046015054",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:54",
+    "media_type": "Text",
+    "index_reference": "46015054",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>54</sup>&nbsp;જ્યારે વિનાશી અવિનાશીપણું ધારણ કરશે, અને મત્યઁ અમરપણું ધારણ કરશે: ત્યારે “મરણ જયમાં ગરક થઈ ગયું છે એ લખેલી વાત પૂર્ણ થશે”</p>"
+  },
+  {
+    "content_id": "10046015055",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:55",
+    "media_type": "Text",
+    "index_reference": "46015055",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>55</sup>&nbsp;“ઓ મરણ, તારો વિજય કયાં? ઓ મૃત્યુ, તારો ડંખ કયાં?”</p>"
+  },
+  {
+    "content_id": "10046015056",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:56",
+    "media_type": "Text",
+    "index_reference": "46015056",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>56</sup>&nbsp;મરણનો ડંખ તો પાપ છે, અને પાપનું સામથ્યઁ નિયમશાસ્ત્ર છે.</p>"
+  },
+  {
+    "content_id": "10046015057",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:57",
+    "media_type": "Text",
+    "index_reference": "46015057",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>57</sup>&nbsp;પણ ઈશ્વર જે આપણા પ્રભુ ઈસુ મસીહ દ્વારા આપણને વિજય આપે છે તેમને ધન્યવાદ.</p>"
+  },
+  {
+    "content_id": "10046015058",
+    "version": "1.0.2",
+    "title": "1 Corinthians 15:58",
+    "media_type": "Text",
+    "index_reference": "46015058",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>58</sup>&nbsp;એ માટે મારા પ્રિય ભાઈઓ અને બહેનો, સ્થિર અને સમર્થ બનો. પ્રભુનું કામમાં સદા લાગુ રહો, કારણ કે તમારી મહેનત પ્રભુમાં નિરર્થક નથી એ તમે જાણો છો.</p>"
+  },
+  {
+    "content_id": "10046016001",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:1",
+    "media_type": "Text",
+    "index_reference": "46016001",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>1</sup>&nbsp;હવે પ્રભુના લોકો માટે ઉઘરાણાં વિશેઃ જે મેં ગલાતિયાંની મંડળીઓને કહ્યું છે તે કરો.</p>"
+  },
+  {
+    "content_id": "10046016002",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:2",
+    "media_type": "Text",
+    "index_reference": "46016002",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>2</sup>&nbsp;હું આવું ત્યારે તમારે ઉઘરાણાં કરવા ન પડે, માટે અઠવાડિયાને પહેલે દિવસે, તમારાંમાંના દરેકે પોતાની કમાણીમાંથી અમુક હિસ્સો રાખી મૂકવો.</p>"
+  },
+  {
+    "content_id": "10046016003",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:3",
+    "media_type": "Text",
+    "index_reference": "46016003",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>3</sup>&nbsp;જયારે હું ત્યાં આવીશ ત્યારે તમે નક્કી કરેલાં ભાઈઓને પત્ર આપીને એ દાન તેઓની સાથે યરુશાલેમ મોકલી આપીશું.</p>"
+  },
+  {
+    "content_id": "10046016004",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:4",
+    "media_type": "Text",
+    "index_reference": "46016004",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>4</sup>&nbsp;અને મારે પણ જવું યોગ્ય લાગશે તો હું તેઓની સાથે જઈશ.</p>"
+  },
+  {
+    "content_id": "10046016005",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:5",
+    "media_type": "Text",
+    "index_reference": "46016005",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>5</sup>&nbsp;મકદોનિયાથી ગયા પછી હું તમારી પાસે આવીશ, કેમકે હું મકદોનિયાથી જવાનો છું.</p>"
+  },
+  {
+    "content_id": "10046016006",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:6",
+    "media_type": "Text",
+    "index_reference": "46016006",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>6</sup>&nbsp;શકય હશે તો હું તમારી સાથે રહીશ, અથવા કદાચ શિયાળો વિતાવિશ, જેથી હું જયાં કંઇ જાઉં ત્યાં મારી મુસાફરીમાં તમે મને મદદ કરો.</p>"
+  },
+  {
+    "content_id": "10046016007",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:7",
+    "media_type": "Text",
+    "index_reference": "46016007",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>7</sup>&nbsp;કેમકે હમણાં જતા તમારી ઊડતી મુલાકાત કરીને આગળ જવાની મારી ઇચ્છા નથી, પરંતુ પ્રભુની ઇચ્છા હોય તો હું તમારી સાથે વધુ સમય રહેવા માગું છું.</p>"
+  },
+  {
+    "content_id": "10046016008",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:8",
+    "media_type": "Text",
+    "index_reference": "46016008",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>8</sup>&nbsp;પચાસમાના પર્વ સુધી હું અહીં એફેસસમાં રહેવાનો છું.</p>"
+  },
+  {
+    "content_id": "10046016009",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:9",
+    "media_type": "Text",
+    "index_reference": "46016009",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>9</sup>&nbsp;કારણ કે એક મહાન અને કાયઁ સફળ થાય એવું દ્રાર મારે સારું ઉઘાડવામાં આવ્યું છે, અને વિરોધીઓ પણ એટલા જ છે.</p>"
+  },
+  {
+    "content_id": "10046016010",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:10",
+    "media_type": "Text",
+    "index_reference": "46016010",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>10</sup>&nbsp;જયારે તિમોથી આવે, ત્યારે જો જો કે તે તમારી સાથે નિભઁય રહે, એ વિશે સંભાળ રાખજો; કેમકે મારી માફક તે પણ પ્રભુનું કામ કરે છે.</p>"
+  },
+  {
+    "content_id": "10046016011",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:11",
+    "media_type": "Text",
+    "index_reference": "46016011",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>11</sup>&nbsp;એ માટે, કોઈ તેનો તુચ્છકાર કરે નહિ. પણ ક્ષેમકુશળ સાથે મારી પાસે પાછો મોકલજો, કારણ કે હું ભાઈઓની સાથે તેની પણ રાહ જોઈ રહ્યો છું.</p>"
+  },
+  {
+    "content_id": "10046016012",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:12",
+    "media_type": "Text",
+    "index_reference": "46016012",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>12</sup>&nbsp;હવે આપણા ભાઈ અપોલસ વિશે: ભાઈઓની સાથે તમારી પાસે આવવાને મેં તેને બહું વિનંતી કરી; અને હમણાં આવવાની તેની બિલકુલ ઈચ્છા ન હતી; પણ જયારે તેને અનુકૂળ પ્રસંગ મળશે ત્યારે તે આવશે.</p>"
+  },
+  {
+    "content_id": "10046016013",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:13",
+    "media_type": "Text",
+    "index_reference": "46016013",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>13</sup>&nbsp;સાવધ રહો; વિશ્વાસમાં દ્રઢ રહો, પુરુષાતન દેખાડો, બળવાન થાઓ.</p>"
+  },
+  {
+    "content_id": "10046016014",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:14",
+    "media_type": "Text",
+    "index_reference": "46016014",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>14</sup>&nbsp;સઘળું પ્રેમપૂર્વક કરો.</p>"
+  },
+  {
+    "content_id": "10046016015",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:15",
+    "media_type": "Text",
+    "index_reference": "46016015",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>15</sup>&nbsp;સ્તેફનાસ અને તેના કુટુંબને તમે જાણો છો કે તે અખાયાનું સૌ પ્રથમફળ છે, અને તેઓ સંતોની સેવામાં લાગુ રહ્યાં, માટે ભાઈઓ અને બહેનો હું તમને વિનંતી કરું છું કે,</p>"
+  },
+  {
+    "content_id": "10046016016",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:16",
+    "media_type": "Text",
+    "index_reference": "46016016",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>16</sup>&nbsp;આવા લોકોને આધીન થાઓ, અને જેઓ કાયઁમાં સહભાગી છે અને તેને માટે મહેનત કરે છે.</p>"
+  },
+  {
+    "content_id": "10046016017",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:17",
+    "media_type": "Text",
+    "index_reference": "46016017",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>17</sup>&nbsp;સ્તેફનાસ, ફોર્તુનાતુસ અને અખૈકસના આવવાથી હું આનંદ પામું છું, કેમકે તમારાથી ખૂટતી મદદ તેઓએ પૂરી પાડી છે.</p>"
+  },
+  {
+    "content_id": "10046016018",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:18",
+    "media_type": "Text",
+    "index_reference": "46016018",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>18</sup>&nbsp;કેમકે તેઓએ મારા તથા તમારા આત્માને ઉત્તેજન પૂરું પાડયું છે. તેથી આવાં માણસોની કદર કરો.</p>"
+  },
+  {
+    "content_id": "10046016019",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:19",
+    "media_type": "Text",
+    "index_reference": "46016019",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>19</sup>&nbsp;આસિયાની મંડળીઓ તમને શુભેચ્છા પાઠવે છે. અકુલા અને પ્રિસિલા પ્રભુમાં, તથા તેઓના ઘરમાં મળતી મંડળી તમને પ્રેમપૂર્વક કુશળતા પાઠવે છે.</p>"
+  },
+  {
+    "content_id": "10046016020",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:20",
+    "media_type": "Text",
+    "index_reference": "46016020",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>20</sup>&nbsp;સવઁ ભાઈઓ અને બહેનો તમને સલામ મોકલે છે, પવિત્ર ચુંબન કરીને એકબીજાને સલામ કહેજો.</p>"
+  },
+  {
+    "content_id": "10046016021",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:21",
+    "media_type": "Text",
+    "index_reference": "46016021",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>21</sup>&nbsp;હું પાઉલ મારા પોતાના હાથે જ સલામ લખું છું.</p>"
+  },
+  {
+    "content_id": "10046016022",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:22",
+    "media_type": "Text",
+    "index_reference": "46016022",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>22</sup>&nbsp;જો કોઈ માણસ પ્રભુ પર પ્રેમ રાખતો નથી તો તે માણસ શાપિત છે, હે પ્રભુ આવો!</p>"
+  },
+  {
+    "content_id": "10046016023",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:23",
+    "media_type": "Text",
+    "index_reference": "46016023",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>23</sup>&nbsp;પ્રભુ ઈસુ મસીહની કૃપા તમારી સાથે હો.</p>"
+  },
+  {
+    "content_id": "10046016024",
+    "version": "1.0.2",
+    "title": "1 Corinthians 16:24",
+    "media_type": "Text",
+    "index_reference": "46016024",
+    "language": "guj",
+    "review_level": "Professional",
+    "content": "<p><sup>24</sup>&nbsp;મસીહ ઈસુમાં મારો પ્રેમ તમ સર્વની સાથે હો. આમીન.</p>"
+  }
+]
